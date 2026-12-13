@@ -1,0 +1,4277 @@
+{
+ "CPU": 4,
+ "GAP": 120,
+ "QUERY": "render 1",
+ "EXTRA": "scenario=cpu&build=profiling",
+ "results": [
+  {
+   "run": 0,
+   "mode": "urgent",
+   "events": [
+    {
+     "name": "keydown",
+     "interactionId": 7790,
+     "startTime": 1563.2000000029802,
+     "processingStart": 1569,
+     "processingEnd": 1570.4000000059605,
+     "duration": 800
+    },
+    {
+     "name": "keypress",
+     "interactionId": 7790,
+     "startTime": 1563.2000000029802,
+     "processingStart": 1570.4000000059605,
+     "processingEnd": 2337.5,
+     "duration": 800
+    },
+    {
+     "name": "beforeinput",
+     "interactionId": 0,
+     "startTime": 1571.4000000059605,
+     "processingStart": 1571.4000000059605,
+     "processingEnd": 1571.5,
+     "duration": 792
+    },
+    {
+     "name": "input",
+     "interactionId": 0,
+     "startTime": 1572.5,
+     "processingStart": 1574.0999999940395,
+     "processingEnd": 2316.7000000029802,
+     "duration": 792
+    },
+    {
+     "name": "keyup",
+     "interactionId": 7790,
+     "startTime": 2338.4000000059605,
+     "processingStart": 2360.0999999940395,
+     "processingEnd": 2360.2999999970198,
+     "duration": 24
+    },
+    {
+     "name": "keydown",
+     "interactionId": 7797,
+     "startTime": 2483.4000000059605,
+     "processingStart": 2483.5,
+     "processingEnd": 2484.2000000029802,
+     "duration": 176
+    },
+    {
+     "name": "keypress",
+     "interactionId": 7797,
+     "startTime": 2483.4000000059605,
+     "processingStart": 2484.2000000029802,
+     "processingEnd": 2650.0999999940395,
+     "duration": 176
+    },
+    {
+     "name": "beforeinput",
+     "interactionId": 0,
+     "startTime": 2484.2000000029802,
+     "processingStart": 2484.2999999970198,
+     "processingEnd": 2484.2999999970198,
+     "duration": 176
+    },
+    {
+     "name": "input",
+     "interactionId": 0,
+     "startTime": 2485.5999999940395,
+     "processingStart": 2485.5999999940395,
+     "processingEnd": 2642.5999999940395,
+     "duration": 176
+    },
+    {
+     "name": "keydown",
+     "interactionId": 7804,
+     "startTime": 2783.5,
+     "processingStart": 2784,
+     "processingEnd": 2784.0999999940395,
+     "duration": 160
+    },
+    {
+     "name": "keypress",
+     "interactionId": 7804,
+     "startTime": 2783.5,
+     "processingStart": 2784.0999999940395,
+     "processingEnd": 2936.2999999970198,
+     "duration": 160
+    },
+    {
+     "name": "beforeinput",
+     "interactionId": 0,
+     "startTime": 2784.0999999940395,
+     "processingStart": 2784.0999999940395,
+     "processingEnd": 2784.0999999940395,
+     "duration": 160
+    },
+    {
+     "name": "input",
+     "interactionId": 0,
+     "startTime": 2785.9000000059605,
+     "processingStart": 2786.4000000059605,
+     "processingEnd": 2936.2999999970198,
+     "duration": 152
+    },
+    {
+     "name": "keydown",
+     "interactionId": 7811,
+     "startTime": 3060.0999999940395,
+     "processingStart": 3060.2999999970198,
+     "processingEnd": 3061.2000000029802,
+     "duration": 152
+    },
+    {
+     "name": "keypress",
+     "interactionId": 7811,
+     "startTime": 3060.0999999940395,
+     "processingStart": 3061.2000000029802,
+     "processingEnd": 3209.5,
+     "duration": 152
+    },
+    {
+     "name": "beforeinput",
+     "interactionId": 0,
+     "startTime": 3061.2000000029802,
+     "processingStart": 3061.2000000029802,
+     "processingEnd": 3061.2000000029802,
+     "duration": 152
+    },
+    {
+     "name": "input",
+     "interactionId": 0,
+     "startTime": 3062.2000000029802,
+     "processingStart": 3063.0999999940395,
+     "processingEnd": 3209.0999999940395,
+     "duration": 152
+    },
+    {
+     "name": "keydown",
+     "interactionId": 7818,
+     "startTime": 3333.5999999940395,
+     "processingStart": 3334,
+     "processingEnd": 3334.7000000029802,
+     "duration": 152
+    },
+    {
+     "name": "keypress",
+     "interactionId": 7818,
+     "startTime": 3333.5999999940395,
+     "processingStart": 3334.7000000029802,
+     "processingEnd": 3484.2000000029802,
+     "duration": 152
+    },
+    {
+     "name": "beforeinput",
+     "interactionId": 0,
+     "startTime": 3335,
+     "processingStart": 3335,
+     "processingEnd": 3335,
+     "duration": 152
+    },
+    {
+     "name": "input",
+     "interactionId": 0,
+     "startTime": 3336,
+     "processingStart": 3336.7000000029802,
+     "processingEnd": 3484.2000000029802,
+     "duration": 152
+    },
+    {
+     "name": "keydown",
+     "interactionId": 7825,
+     "startTime": 3610.4000000059605,
+     "processingStart": 3610.7000000029802,
+     "processingEnd": 3610.7999999970198,
+     "duration": 160
+    },
+    {
+     "name": "keypress",
+     "interactionId": 7825,
+     "startTime": 3610.4000000059605,
+     "processingStart": 3610.7999999970198,
+     "processingEnd": 3763.7999999970198,
+     "duration": 160
+    },
+    {
+     "name": "beforeinput",
+     "interactionId": 0,
+     "startTime": 3610.7999999970198,
+     "processingStart": 3610.7999999970198,
+     "processingEnd": 3610.7999999970198,
+     "duration": 160
+    },
+    {
+     "name": "input",
+     "interactionId": 0,
+     "startTime": 3612.2999999970198,
+     "processingStart": 3612.5,
+     "processingEnd": 3763.7999999970198,
+     "duration": 152
+    },
+    {
+     "name": "keydown",
+     "interactionId": 7832,
+     "startTime": 3890.5999999940395,
+     "processingStart": 3891.0999999940395,
+     "processingEnd": 3891.2000000029802,
+     "duration": 160
+    },
+    {
+     "name": "keypress",
+     "interactionId": 7832,
+     "startTime": 3890.5999999940395,
+     "processingStart": 3891.2000000029802,
+     "processingEnd": 4046,
+     "duration": 160
+    },
+    {
+     "name": "beforeinput",
+     "interactionId": 0,
+     "startTime": 3891.2999999970198,
+     "processingStart": 3891.2999999970198,
+     "processingEnd": 3891.2999999970198,
+     "duration": 160
+    },
+    {
+     "name": "input",
+     "interactionId": 0,
+     "startTime": 3893,
+     "processingStart": 3893,
+     "processingEnd": 4046,
+     "duration": 160
+    },
+    {
+     "name": "keydown",
+     "interactionId": 7839,
+     "startTime": 4172.20000000298,
+     "processingStart": 4172.70000000298,
+     "processingEnd": 4172.9000000059605,
+     "duration": 72
+    },
+    {
+     "name": "keypress",
+     "interactionId": 7839,
+     "startTime": 4172.20000000298,
+     "processingStart": 4172.9000000059605,
+     "processingEnd": 4239.4000000059605,
+     "duration": 72
+    },
+    {
+     "name": "beforeinput",
+     "interactionId": 0,
+     "startTime": 4172.9000000059605,
+     "processingStart": 4172.9000000059605,
+     "processingEnd": 4172.9000000059605,
+     "duration": 72
+    },
+    {
+     "name": "input",
+     "interactionId": 0,
+     "startTime": 4173.79999999702,
+     "processingStart": 4174.79999999702,
+     "processingEnd": 4235.9000000059605,
+     "duration": 72
+    }
+   ],
+   "loafs": [
+    {
+     "startTime": 1563.9000000059605,
+     "duration": 788.8999999910593,
+     "blockingDuration": 738.5,
+     "renderStart": 2337.9000000059605,
+     "styleAndLayoutStart": 2337.9000000059605,
+     "scripts": [
+      {
+       "invoker": "DIV#root.oninput",
+       "invokerType": "event-listener",
+       "duration": 742.2000000029802,
+       "forcedStyleAndLayoutDuration": 0
+      }
+     ]
+    },
+    {
+     "startTime": 2483.5,
+     "duration": 169.29999999701977,
+     "blockingDuration": 119.3,
+     "renderStart": 2650.0999999940395,
+     "styleAndLayoutStart": 2650.0999999940395,
+     "scripts": [
+      {
+       "invoker": "DIV#root.oninput",
+       "invokerType": "event-listener",
+       "duration": 156.29999999701977,
+       "forcedStyleAndLayoutDuration": 0
+      }
+     ]
+    },
+    {
+     "startTime": 2783.7999999970198,
+     "duration": 154.40000000596046,
+     "blockingDuration": 103.2,
+     "renderStart": 2937.5,
+     "styleAndLayoutStart": 2937.5,
+     "scripts": [
+      {
+       "invoker": "DIV#root.oninput",
+       "invokerType": "event-listener",
+       "duration": 149.8999999910593,
+       "forcedStyleAndLayoutDuration": 0
+      }
+     ]
+    },
+    {
+     "startTime": 3060.2999999970198,
+     "duration": 150.20000000298023,
+     "blockingDuration": 100.3,
+     "renderStart": 3209.5,
+     "styleAndLayoutStart": 3209.5999999940395,
+     "scripts": [
+      {
+       "invoker": "DIV#root.oninput",
+       "invokerType": "event-listener",
+       "duration": 145.90000000596046,
+       "forcedStyleAndLayoutDuration": 0
+      }
+     ]
+    },
+    {
+     "startTime": 3334,
+     "duration": 151.29999999701977,
+     "blockingDuration": 101.2,
+     "renderStart": 3484.2999999970198,
+     "styleAndLayoutStart": 3484.2999999970198,
+     "scripts": [
+      {
+       "invoker": "DIV#root.oninput",
+       "invokerType": "event-listener",
+       "duration": 147.40000000596046,
+       "forcedStyleAndLayoutDuration": 0
+      }
+     ]
+    },
+    {
+     "startTime": 3610.7000000029802,
+     "duration": 154.20000000298023,
+     "blockingDuration": 104.2,
+     "renderStart": 3763.9000000059605,
+     "styleAndLayoutStart": 3763.9000000059605,
+     "scripts": [
+      {
+       "invoker": "DIV#root.oninput",
+       "invokerType": "event-listener",
+       "duration": 150.59999999403954,
+       "forcedStyleAndLayoutDuration": 0
+      }
+     ]
+    },
+    {
+     "startTime": 3890.9000000059605,
+     "duration": 156.19999998807907,
+     "blockingDuration": 106.1,
+     "renderStart": 4046.2000000029802,
+     "styleAndLayoutStart": 4046.2000000029802,
+     "scripts": [
+      {
+       "invoker": "DIV#root.oninput",
+       "invokerType": "event-listener",
+       "duration": 152.90000000596046,
+       "forcedStyleAndLayoutDuration": 0
+      }
+     ]
+    },
+    {
+     "startTime": 4172.5999999940395,
+     "duration": 67.80000001192093,
+     "blockingDuration": 17.7,
+     "renderStart": 4239.5,
+     "styleAndLayoutStart": 4239.5,
+     "scripts": [
+      {
+       "invoker": "DIV#root.oninput",
+       "invokerType": "event-listener",
+       "duration": 61.1000000089407,
+       "forcedStyleAndLayoutDuration": 0
+      }
+     ]
+    }
+   ],
+   "commits": [
+    {
+     "id": "list",
+     "phase": "update",
+     "actualDuration": 715.9000000208616,
+     "startTime": 1577.0999999940395,
+     "commitTime": 2294.2000000029802
+    },
+    {
+     "id": "list",
+     "phase": "update",
+     "actualDuration": 140.99999998509884,
+     "startTime": 2486.5,
+     "commitTime": 2628.9000000059605
+    },
+    {
+     "id": "list",
+     "phase": "update",
+     "actualDuration": 146.70000000298023,
+     "startTime": 2786.5999999940395,
+     "commitTime": 2933.2999999970198
+    },
+    {
+     "id": "list",
+     "phase": "update",
+     "actualDuration": 140.90000000596046,
+     "startTime": 3063.7000000029802,
+     "commitTime": 3205.7999999970198
+    },
+    {
+     "id": "list",
+     "phase": "update",
+     "actualDuration": 143.90000000596046,
+     "startTime": 3336.9000000059605,
+     "commitTime": 3481.4000000059605
+    },
+    {
+     "id": "list",
+     "phase": "update",
+     "actualDuration": 147.20000000298023,
+     "startTime": 3613.2999999970198,
+     "commitTime": 3761.0999999940395
+    },
+    {
+     "id": "list",
+     "phase": "update",
+     "actualDuration": 148.50000001490116,
+     "startTime": 3894.2000000029802,
+     "commitTime": 4043.0999999940395
+    },
+    {
+     "id": "list",
+     "phase": "update",
+     "actualDuration": 56.70000001788139,
+     "startTime": 4175.29999999702,
+     "commitTime": 4233
+    }
+   ],
+   "keys": [
+    {
+     "key": "r",
+     "t": 1563.2000000029802
+    },
+    {
+     "key": "e",
+     "t": 2483.4000000059605
+    },
+    {
+     "key": "n",
+     "t": 2783.5
+    },
+    {
+     "key": "d",
+     "t": 3060.0999999940395
+    },
+    {
+     "key": "e",
+     "t": 3333.5999999940395
+    },
+    {
+     "key": "r",
+     "t": 3610.4000000059605
+    },
+    {
+     "key": " ",
+     "t": 3890.5999999940395
+    },
+    {
+     "key": "1",
+     "t": 4172.20000000298
+    }
+   ],
+   "t0": 1508.2999999970198,
+   "value": "render 1",
+   "rows": 139
+  },
+  {
+   "run": 0,
+   "mode": "transition",
+   "events": [
+    {
+     "name": "keydown",
+     "interactionId": 5352,
+     "startTime": 1510.9000000059605,
+     "processingStart": 1514.7999999970198,
+     "processingEnd": 1515.0999999940395,
+     "duration": 24
+    },
+    {
+     "name": "keypress",
+     "interactionId": 5352,
+     "startTime": 1510.9000000059605,
+     "processingStart": 1515.2000000029802,
+     "processingEnd": 1522.7000000029802,
+     "duration": 24
+    },
+    {
+     "name": "beforeinput",
+     "interactionId": 0,
+     "startTime": 1515.7999999970198,
+     "processingStart": 1515.7999999970198,
+     "processingEnd": 1515.7999999970198,
+     "duration": 16
+    },
+    {
+     "name": "input",
+     "interactionId": 0,
+     "startTime": 1517.5,
+     "processingStart": 1518.2000000029802,
+     "processingEnd": 1522.5999999940395,
+     "duration": 16
+    },
+    {
+     "name": "keydown",
+     "interactionId": 5359,
+     "startTime": 1655.4000000059605,
+     "processingStart": 1660.0999999940395,
+     "processingEnd": 1660.2000000029802,
+     "duration": 16
+    },
+    {
+     "name": "keypress",
+     "interactionId": 5359,
+     "startTime": 1655.4000000059605,
+     "processingStart": 1660.2000000029802,
+     "processingEnd": 1663,
+     "duration": 16
+    },
+    {
+     "name": "keydown",
+     "interactionId": 5380,
+     "startTime": 2056.2000000029802,
+     "processingStart": 2057.5,
+     "processingEnd": 2058.4000000059605,
+     "duration": 24
+    },
+    {
+     "name": "keypress",
+     "interactionId": 5380,
+     "startTime": 2056.2000000029802,
+     "processingStart": 2058.4000000059605,
+     "processingEnd": 2061.0999999940395,
+     "duration": 24
+    },
+    {
+     "name": "beforeinput",
+     "interactionId": 0,
+     "startTime": 2058.4000000059605,
+     "processingStart": 2058.4000000059605,
+     "processingEnd": 2058.4000000059605,
+     "duration": 16
+    },
+    {
+     "name": "input",
+     "interactionId": 0,
+     "startTime": 2059.9000000059605,
+     "processingStart": 2060,
+     "processingEnd": 2061.0999999940395,
+     "duration": 16
+    },
+    {
+     "name": "keydown",
+     "interactionId": 5394,
+     "startTime": 2323.7000000029802,
+     "processingStart": 2324.7000000029802,
+     "processingEnd": 2324.7999999970198,
+     "duration": 24
+    },
+    {
+     "name": "keypress",
+     "interactionId": 5394,
+     "startTime": 2323.7000000029802,
+     "processingStart": 2324.7999999970198,
+     "processingEnd": 2327,
+     "duration": 24
+    },
+    {
+     "name": "beforeinput",
+     "interactionId": 0,
+     "startTime": 2324.7999999970198,
+     "processingStart": 2324.7999999970198,
+     "processingEnd": 2324.7999999970198,
+     "duration": 24
+    },
+    {
+     "name": "input",
+     "interactionId": 0,
+     "startTime": 2325.7000000029802,
+     "processingStart": 2325.7000000029802,
+     "processingEnd": 2326.9000000059605,
+     "duration": 24
+    },
+    {
+     "name": "keyup",
+     "interactionId": 5394,
+     "startTime": 2327.5,
+     "processingStart": 2327.9000000059605,
+     "processingEnd": 2328,
+     "duration": 24
+    },
+    {
+     "name": "keydown",
+     "interactionId": 5401,
+     "startTime": 2448.9000000059605,
+     "processingStart": 2452.2999999970198,
+     "processingEnd": 2452.7000000029802,
+     "duration": 16
+    },
+    {
+     "name": "keypress",
+     "interactionId": 5401,
+     "startTime": 2448.9000000059605,
+     "processingStart": 2452.7000000029802,
+     "processingEnd": 2454.7000000029802,
+     "duration": 16
+    }
+   ],
+   "loafs": [],
+   "commits": [
+    {
+     "id": "list",
+     "phase": "update",
+     "actualDuration": 0,
+     "startTime": 1521.9000000059605,
+     "commitTime": 1522
+    },
+    {
+     "id": "list",
+     "phase": "update",
+     "actualDuration": 0,
+     "startTime": 1662.7999999970198,
+     "commitTime": 1662.9000000059605
+    },
+    {
+     "id": "list",
+     "phase": "update",
+     "actualDuration": 0,
+     "startTime": 1795,
+     "commitTime": 1795
+    },
+    {
+     "id": "list",
+     "phase": "update",
+     "actualDuration": 0,
+     "startTime": 1927.7000000029802,
+     "commitTime": 1927.7000000029802
+    },
+    {
+     "id": "list",
+     "phase": "update",
+     "actualDuration": 0,
+     "startTime": 2061,
+     "commitTime": 2061.0999999940395
+    },
+    {
+     "id": "list",
+     "phase": "update",
+     "actualDuration": 0,
+     "startTime": 2195.5,
+     "commitTime": 2195.5
+    },
+    {
+     "id": "list",
+     "phase": "update",
+     "actualDuration": 0,
+     "startTime": 2326.7999999970198,
+     "commitTime": 2326.7999999970198
+    },
+    {
+     "id": "list",
+     "phase": "update",
+     "actualDuration": 0.10000000894069672,
+     "startTime": 2454.5999999940395,
+     "commitTime": 2454.7000000029802
+    },
+    {
+     "id": "list",
+     "phase": "update",
+     "actualDuration": 55.200000032782555,
+     "startTime": 2461.7999999970198,
+     "commitTime": 2520.9000000059605
+    }
+   ],
+   "keys": [
+    {
+     "key": "r",
+     "t": 1510.9000000059605
+    },
+    {
+     "key": "e",
+     "t": 1655.4000000059605
+    },
+    {
+     "key": "n",
+     "t": 1791.7000000029802
+    },
+    {
+     "key": "d",
+     "t": 1924.4000000059605
+    },
+    {
+     "key": "e",
+     "t": 2056.2000000029802
+    },
+    {
+     "key": "r",
+     "t": 2190.5999999940395
+    },
+    {
+     "key": " ",
+     "t": 2323.7000000029802
+    },
+    {
+     "key": "1",
+     "t": 2448.9000000059605
+    }
+   ],
+   "t0": 1506.4000000059605,
+   "value": "render 1",
+   "rows": 139
+  },
+  {
+   "run": 0,
+   "mode": "deferred",
+   "events": [
+    {
+     "name": "keydown",
+     "interactionId": 1586,
+     "startTime": 1517.0999999940395,
+     "processingStart": 1520.7000000029802,
+     "processingEnd": 1521.2999999970198,
+     "duration": 16
+    },
+    {
+     "name": "keypress",
+     "interactionId": 1586,
+     "startTime": 1517.0999999940395,
+     "processingStart": 1521.2999999970198,
+     "processingEnd": 1526.2000000029802,
+     "duration": 16
+    },
+    {
+     "name": "beforeinput",
+     "interactionId": 0,
+     "startTime": 1521.2999999970198,
+     "processingStart": 1521.2999999970198,
+     "processingEnd": 1521.2999999970198,
+     "duration": 16
+    },
+    {
+     "name": "input",
+     "interactionId": 0,
+     "startTime": 1522.2999999970198,
+     "processingStart": 1523.7999999970198,
+     "processingEnd": 1526.2000000029802,
+     "duration": 16
+    },
+    {
+     "name": "keydown",
+     "interactionId": 1593,
+     "startTime": 1655.5,
+     "processingStart": 1659.3999999910593,
+     "processingEnd": 1659.8999999910593,
+     "duration": 16
+    },
+    {
+     "name": "keypress",
+     "interactionId": 1593,
+     "startTime": 1655.5,
+     "processingStart": 1659.8999999910593,
+     "processingEnd": 1662.0999999940395,
+     "duration": 16
+    },
+    {
+     "name": "keydown",
+     "interactionId": 1607,
+     "startTime": 1926.3999999910593,
+     "processingStart": 1929.5,
+     "processingEnd": 1929.5999999940395,
+     "duration": 24
+    },
+    {
+     "name": "keypress",
+     "interactionId": 1607,
+     "startTime": 1926.3999999910593,
+     "processingStart": 1929.5999999940395,
+     "processingEnd": 1932.5999999940395,
+     "duration": 24
+    },
+    {
+     "name": "beforeinput",
+     "interactionId": 0,
+     "startTime": 1929.5999999940395,
+     "processingStart": 1929.5999999940395,
+     "processingEnd": 1929.5999999940395,
+     "duration": 16
+    },
+    {
+     "name": "input",
+     "interactionId": 0,
+     "startTime": 1931.2000000029802,
+     "processingStart": 1931.7999999970198,
+     "processingEnd": 1932.5999999940395,
+     "duration": 16
+    },
+    {
+     "name": "keydown",
+     "interactionId": 1621,
+     "startTime": 2193.7999999970198,
+     "processingStart": 2196.7999999970198,
+     "processingEnd": 2197.5,
+     "duration": 16
+    },
+    {
+     "name": "keypress",
+     "interactionId": 1621,
+     "startTime": 2193.7999999970198,
+     "processingStart": 2197.5,
+     "processingEnd": 2200.7000000029802,
+     "duration": 16
+    },
+    {
+     "name": "keydown",
+     "interactionId": 1628,
+     "startTime": 2328.0999999940395,
+     "processingStart": 2333,
+     "processingEnd": 2333.7000000029802,
+     "duration": 16
+    },
+    {
+     "name": "keypress",
+     "interactionId": 1628,
+     "startTime": 2328.0999999940395,
+     "processingStart": 2333.7000000029802,
+     "processingEnd": 2336.2999999970198,
+     "duration": 16
+    }
+   ],
+   "loafs": [],
+   "commits": [
+    {
+     "id": "list",
+     "phase": "update",
+     "actualDuration": 0,
+     "startTime": 1525.2999999970198,
+     "commitTime": 1525.3999999910593
+    },
+    {
+     "id": "list",
+     "phase": "update",
+     "actualDuration": 0,
+     "startTime": 1661.8999999910593,
+     "commitTime": 1662
+    },
+    {
+     "id": "list",
+     "phase": "update",
+     "actualDuration": 0,
+     "startTime": 1796,
+     "commitTime": 1796.0999999940395
+    },
+    {
+     "id": "list",
+     "phase": "update",
+     "actualDuration": 0,
+     "startTime": 1931.8999999910593,
+     "commitTime": 1931.8999999910593
+    },
+    {
+     "id": "list",
+     "phase": "update",
+     "actualDuration": 0,
+     "startTime": 2065.2999999970198,
+     "commitTime": 2065.2999999970198
+    },
+    {
+     "id": "list",
+     "phase": "update",
+     "actualDuration": 0,
+     "startTime": 2200.2000000029802,
+     "commitTime": 2200.2000000029802
+    },
+    {
+     "id": "list",
+     "phase": "update",
+     "actualDuration": 0,
+     "startTime": 2335.5,
+     "commitTime": 2335.5
+    },
+    {
+     "id": "list",
+     "phase": "update",
+     "actualDuration": 0,
+     "startTime": 2471.2000000029802,
+     "commitTime": 2471.2999999970198
+    },
+    {
+     "id": "list",
+     "phase": "update",
+     "actualDuration": 54.8999999910593,
+     "startTime": 2477.5,
+     "commitTime": 2535.7000000029802
+    }
+   ],
+   "keys": [
+    {
+     "key": "r",
+     "t": 1517.0999999940395
+    },
+    {
+     "key": "e",
+     "t": 1655.5
+    },
+    {
+     "key": "n",
+     "t": 1792.2000000029802
+    },
+    {
+     "key": "d",
+     "t": 1926.3999999910593
+    },
+    {
+     "key": "e",
+     "t": 2060.5
+    },
+    {
+     "key": "r",
+     "t": 2193.7999999970198
+    },
+    {
+     "key": " ",
+     "t": 2328.0999999940395
+    },
+    {
+     "key": "1",
+     "t": 2465.5999999940395
+    }
+   ],
+   "t0": 1510.8999999910593,
+   "value": "render 1",
+   "rows": 139
+  },
+  {
+   "run": 1,
+   "mode": "urgent",
+   "events": [
+    {
+     "name": "keydown",
+     "interactionId": 172,
+     "startTime": 1505.9000000059605,
+     "processingStart": 1509.7000000029802,
+     "processingEnd": 1509.800000011921,
+     "duration": 808
+    },
+    {
+     "name": "keypress",
+     "interactionId": 172,
+     "startTime": 1505.9000000059605,
+     "processingStart": 1509.800000011921,
+     "processingEnd": 2289.1000000089407,
+     "duration": 808
+    },
+    {
+     "name": "beforeinput",
+     "interactionId": 0,
+     "startTime": 1509.800000011921,
+     "processingStart": 1509.800000011921,
+     "processingEnd": 1509.800000011921,
+     "duration": 808
+    },
+    {
+     "name": "input",
+     "interactionId": 0,
+     "startTime": 1511.1000000089407,
+     "processingStart": 1511.800000011921,
+     "processingEnd": 2271.5,
+     "duration": 800
+    },
+    {
+     "name": "keyup",
+     "interactionId": 172,
+     "startTime": 2289.9000000059605,
+     "processingStart": 2310.6000000089407,
+     "processingEnd": 2310.7000000029802,
+     "duration": 24
+    },
+    {
+     "name": "keydown",
+     "interactionId": 179,
+     "startTime": 2433.6000000089407,
+     "processingStart": 2433.800000011921,
+     "processingEnd": 2434.7000000029802,
+     "duration": 176
+    },
+    {
+     "name": "keypress",
+     "interactionId": 179,
+     "startTime": 2433.6000000089407,
+     "processingStart": 2434.7000000029802,
+     "processingEnd": 2600.2000000029802,
+     "duration": 176
+    },
+    {
+     "name": "beforeinput",
+     "interactionId": 0,
+     "startTime": 2434.7000000029802,
+     "processingStart": 2434.7000000029802,
+     "processingEnd": 2434.7000000029802,
+     "duration": 176
+    },
+    {
+     "name": "input",
+     "interactionId": 0,
+     "startTime": 2435.7000000029802,
+     "processingStart": 2436,
+     "processingEnd": 2594.4000000059605,
+     "duration": 176
+    },
+    {
+     "name": "keydown",
+     "interactionId": 186,
+     "startTime": 2729.9000000059605,
+     "processingStart": 2730.1000000089407,
+     "processingEnd": 2730.6000000089407,
+     "duration": 152
+    },
+    {
+     "name": "keypress",
+     "interactionId": 186,
+     "startTime": 2729.9000000059605,
+     "processingStart": 2730.6000000089407,
+     "processingEnd": 2876.300000011921,
+     "duration": 152
+    },
+    {
+     "name": "beforeinput",
+     "interactionId": 0,
+     "startTime": 2730.6000000089407,
+     "processingStart": 2730.6000000089407,
+     "processingEnd": 2730.6000000089407,
+     "duration": 152
+    },
+    {
+     "name": "input",
+     "interactionId": 0,
+     "startTime": 2730.9000000059605,
+     "processingStart": 2731.6000000089407,
+     "processingEnd": 2876.300000011921,
+     "duration": 152
+    },
+    {
+     "name": "keydown",
+     "interactionId": 193,
+     "startTime": 3002.4000000059605,
+     "processingStart": 3003.300000011921,
+     "processingEnd": 3003.7000000029802,
+     "duration": 160
+    },
+    {
+     "name": "keypress",
+     "interactionId": 193,
+     "startTime": 3002.4000000059605,
+     "processingStart": 3003.7000000029802,
+     "processingEnd": 3154.4000000059605,
+     "duration": 160
+    },
+    {
+     "name": "beforeinput",
+     "interactionId": 0,
+     "startTime": 3003.7000000029802,
+     "processingStart": 3003.7000000029802,
+     "processingEnd": 3003.7000000029802,
+     "duration": 160
+    },
+    {
+     "name": "input",
+     "interactionId": 0,
+     "startTime": 3003.9000000059605,
+     "processingStart": 3004.800000011921,
+     "processingEnd": 3154.4000000059605,
+     "duration": 152
+    },
+    {
+     "name": "keydown",
+     "interactionId": 200,
+     "startTime": 3279.5,
+     "processingStart": 3280.1000000089407,
+     "processingEnd": 3280.2000000029802,
+     "duration": 144
+    },
+    {
+     "name": "keypress",
+     "interactionId": 200,
+     "startTime": 3279.5,
+     "processingStart": 3280.300000011921,
+     "processingEnd": 3423,
+     "duration": 144
+    },
+    {
+     "name": "beforeinput",
+     "interactionId": 0,
+     "startTime": 3280.300000011921,
+     "processingStart": 3280.300000011921,
+     "processingEnd": 3280.300000011921,
+     "duration": 144
+    },
+    {
+     "name": "input",
+     "interactionId": 0,
+     "startTime": 3281.4000000059605,
+     "processingStart": 3281.5,
+     "processingEnd": 3423,
+     "duration": 144
+    },
+    {
+     "name": "keydown",
+     "interactionId": 207,
+     "startTime": 3549.2000000029802,
+     "processingStart": 3549.6000000089407,
+     "processingEnd": 3550.1000000089407,
+     "duration": 136
+    },
+    {
+     "name": "keypress",
+     "interactionId": 207,
+     "startTime": 3549.2000000029802,
+     "processingStart": 3550.1000000089407,
+     "processingEnd": 3685.300000011921,
+     "duration": 136
+    },
+    {
+     "name": "beforeinput",
+     "interactionId": 0,
+     "startTime": 3550.2000000029802,
+     "processingStart": 3550.2000000029802,
+     "processingEnd": 3550.2000000029802,
+     "duration": 136
+    },
+    {
+     "name": "input",
+     "interactionId": 0,
+     "startTime": 3550.300000011921,
+     "processingStart": 3551.1000000089407,
+     "processingEnd": 3685.2000000029802,
+     "duration": 136
+    },
+    {
+     "name": "keydown",
+     "interactionId": 214,
+     "startTime": 3810.2000000029802,
+     "processingStart": 3810.7000000029802,
+     "processingEnd": 3810.800000011921,
+     "duration": 160
+    },
+    {
+     "name": "keypress",
+     "interactionId": 214,
+     "startTime": 3810.2000000029802,
+     "processingStart": 3810.800000011921,
+     "processingEnd": 3962.2000000029802,
+     "duration": 160
+    },
+    {
+     "name": "beforeinput",
+     "interactionId": 0,
+     "startTime": 3810.9000000059605,
+     "processingStart": 3810.9000000059605,
+     "processingEnd": 3810.9000000059605,
+     "duration": 152
+    },
+    {
+     "name": "input",
+     "interactionId": 0,
+     "startTime": 3811.7000000029802,
+     "processingStart": 3812.7000000029802,
+     "processingEnd": 3962.2000000029802,
+     "duration": 152
+    },
+    {
+     "name": "keydown",
+     "interactionId": 221,
+     "startTime": 4086,
+     "processingStart": 4086.300000011921,
+     "processingEnd": 4086.6000000089407,
+     "duration": 72
+    },
+    {
+     "name": "keypress",
+     "interactionId": 221,
+     "startTime": 4086,
+     "processingStart": 4086.6000000089407,
+     "processingEnd": 4149.300000011921,
+     "duration": 72
+    },
+    {
+     "name": "beforeinput",
+     "interactionId": 0,
+     "startTime": 4086.9000000059605,
+     "processingStart": 4086.9000000059605,
+     "processingEnd": 4086.9000000059605,
+     "duration": 72
+    },
+    {
+     "name": "input",
+     "interactionId": 0,
+     "startTime": 4087.6000000089407,
+     "processingStart": 4087.9000000059605,
+     "processingEnd": 4146.5,
+     "duration": 64
+    }
+   ],
+   "loafs": [
+    {
+     "startTime": 1508.800000011921,
+     "duration": 795.5999999940395,
+     "blockingDuration": 744.8,
+     "renderStart": 2289.7000000029802,
+     "styleAndLayoutStart": 2289.800000011921,
+     "scripts": [
+      {
+       "invoker": "DIV#root.oninput",
+       "invokerType": "event-listener",
+       "duration": 759.6999999880791,
+       "forcedStyleAndLayoutDuration": 0
+      }
+     ]
+    },
+    {
+     "startTime": 2433.800000011921,
+     "duration": 168.29999999701977,
+     "blockingDuration": 118,
+     "renderStart": 2600.6000000089407,
+     "styleAndLayoutStart": 2600.7000000029802,
+     "scripts": [
+      {
+       "invoker": "DIV#root.oninput",
+       "invokerType": "event-listener",
+       "duration": 158.1000000089407,
+       "forcedStyleAndLayoutDuration": 0
+      }
+     ]
+    },
+    {
+     "startTime": 2730.1000000089407,
+     "duration": 147.79999999701977,
+     "blockingDuration": 97.7,
+     "renderStart": 2876.300000011921,
+     "styleAndLayoutStart": 2876.4000000059605,
+     "scripts": [
+      {
+       "invoker": "DIV#root.oninput",
+       "invokerType": "event-listener",
+       "duration": 144.70000000298023,
+       "forcedStyleAndLayoutDuration": 0
+      }
+     ]
+    },
+    {
+     "startTime": 3003.2000000029802,
+     "duration": 152.29999999701977,
+     "blockingDuration": 102.3,
+     "renderStart": 3154.5,
+     "styleAndLayoutStart": 3154.5,
+     "scripts": [
+      {
+       "invoker": "DIV#root.oninput",
+       "invokerType": "event-listener",
+       "duration": 149.59999999403954,
+       "forcedStyleAndLayoutDuration": 0
+      }
+     ]
+    },
+    {
+     "startTime": 3280.1000000089407,
+     "duration": 144.59999999403954,
+     "blockingDuration": 94.4,
+     "renderStart": 3423.800000011921,
+     "styleAndLayoutStart": 3423.800000011921,
+     "scripts": [
+      {
+       "invoker": "DIV#root.oninput",
+       "invokerType": "event-listener",
+       "duration": 141.40000000596046,
+       "forcedStyleAndLayoutDuration": 0
+      }
+     ]
+    },
+    {
+     "startTime": 3549.6000000089407,
+     "duration": 136.8999999910593,
+     "blockingDuration": 86.8,
+     "renderStart": 3685.4000000059605,
+     "styleAndLayoutStart": 3685.4000000059605,
+     "scripts": [
+      {
+       "invoker": "DIV#root.oninput",
+       "invokerType": "event-listener",
+       "duration": 134,
+       "forcedStyleAndLayoutDuration": 0
+      }
+     ]
+    },
+    {
+     "startTime": 3810.7000000029802,
+     "duration": 153.29999999701977,
+     "blockingDuration": 103,
+     "renderStart": 3963.4000000059605,
+     "styleAndLayoutStart": 3963.4000000059605,
+     "scripts": [
+      {
+       "invoker": "DIV#root.oninput",
+       "invokerType": "event-listener",
+       "duration": 149.5,
+       "forcedStyleAndLayoutDuration": 0
+      }
+     ]
+    },
+    {
+     "startTime": 4086.2000000029802,
+     "duration": 65.1000000089407,
+     "blockingDuration": 13.9,
+     "renderStart": 4150.4000000059605,
+     "styleAndLayoutStart": 4150.4000000059605,
+     "scripts": [
+      {
+       "invoker": "DIV#root.oninput",
+       "invokerType": "event-listener",
+       "duration": 58.599999994039536,
+       "forcedStyleAndLayoutDuration": 0
+      }
+     ]
+    }
+   ],
+   "commits": [
+    {
+     "id": "list",
+     "phase": "update",
+     "actualDuration": 739.400000050664,
+     "startTime": 1512,
+     "commitTime": 2254.4000000059605
+    },
+    {
+     "id": "list",
+     "phase": "update",
+     "actualDuration": 146.19999998807907,
+     "startTime": 2436.800000011921,
+     "commitTime": 2583.2000000029802
+    },
+    {
+     "id": "list",
+     "phase": "update",
+     "actualDuration": 142.69999998807907,
+     "startTime": 2731.800000011921,
+     "commitTime": 2874.5
+    },
+    {
+     "id": "list",
+     "phase": "update",
+     "actualDuration": 146.50000001490116,
+     "startTime": 3005.2000000029802,
+     "commitTime": 3152.7000000029802
+    },
+    {
+     "id": "list",
+     "phase": "update",
+     "actualDuration": 138.8999999910593,
+     "startTime": 3282.1000000089407,
+     "commitTime": 3422
+    },
+    {
+     "id": "list",
+     "phase": "update",
+     "actualDuration": 132.09999999403954,
+     "startTime": 3551.300000011921,
+     "commitTime": 3683.7000000029802
+    },
+    {
+     "id": "list",
+     "phase": "update",
+     "actualDuration": 148.2000000178814,
+     "startTime": 3813,
+     "commitTime": 3961.6000000089407
+    },
+    {
+     "id": "list",
+     "phase": "update",
+     "actualDuration": 54.8999999910593,
+     "startTime": 4088.300000011921,
+     "commitTime": 4143.300000011921
+    }
+   ],
+   "keys": [
+    {
+     "key": "r",
+     "t": 1505.9000000059605
+    },
+    {
+     "key": "e",
+     "t": 2433.6000000089407
+    },
+    {
+     "key": "n",
+     "t": 2729.9000000059605
+    },
+    {
+     "key": "d",
+     "t": 3002.4000000059605
+    },
+    {
+     "key": "e",
+     "t": 3279.5
+    },
+    {
+     "key": "r",
+     "t": 3549.2000000029802
+    },
+    {
+     "key": " ",
+     "t": 3810.2000000029802
+    },
+    {
+     "key": "1",
+     "t": 4086
+    }
+   ],
+   "t0": 1505.300000011921,
+   "value": "render 1",
+   "rows": 139
+  },
+  {
+   "run": 1,
+   "mode": "transition",
+   "events": [
+    {
+     "name": "keydown",
+     "interactionId": 4712,
+     "startTime": 1509.5,
+     "processingStart": 1513,
+     "processingEnd": 1513.7999999970198,
+     "duration": 16
+    },
+    {
+     "name": "keypress",
+     "interactionId": 4712,
+     "startTime": 1509.5,
+     "processingStart": 1513.7999999970198,
+     "processingEnd": 1518.7999999970198,
+     "duration": 16
+    },
+    {
+     "name": "beforeinput",
+     "interactionId": 0,
+     "startTime": 1513.7999999970198,
+     "processingStart": 1513.7999999970198,
+     "processingEnd": 1513.7999999970198,
+     "duration": 16
+    },
+    {
+     "name": "input",
+     "interactionId": 0,
+     "startTime": 1515.199999988079,
+     "processingStart": 1516.199999988079,
+     "processingEnd": 1518.7999999970198,
+     "duration": 16
+    },
+    {
+     "name": "keydown",
+     "interactionId": 4719,
+     "startTime": 1649.699999988079,
+     "processingStart": 1655.5,
+     "processingEnd": 1655.5999999940395,
+     "duration": 16
+    },
+    {
+     "name": "keypress",
+     "interactionId": 4719,
+     "startTime": 1649.699999988079,
+     "processingStart": 1655.5999999940395,
+     "processingEnd": 1657.699999988079,
+     "duration": 16
+    }
+   ],
+   "loafs": [],
+   "commits": [
+    {
+     "id": "list",
+     "phase": "update",
+     "actualDuration": 0,
+     "startTime": 1518.0999999940395,
+     "commitTime": 1518.199999988079
+    },
+    {
+     "id": "list",
+     "phase": "update",
+     "actualDuration": 0,
+     "startTime": 1656.5999999940395,
+     "commitTime": 1656.5999999940395
+    },
+    {
+     "id": "list",
+     "phase": "update",
+     "actualDuration": 0,
+     "startTime": 1791,
+     "commitTime": 1791
+    },
+    {
+     "id": "list",
+     "phase": "update",
+     "actualDuration": 0,
+     "startTime": 1920.2999999970198,
+     "commitTime": 1920.2999999970198
+    },
+    {
+     "id": "list",
+     "phase": "update",
+     "actualDuration": 0,
+     "startTime": 2052.2999999970198,
+     "commitTime": 2052.2999999970198
+    },
+    {
+     "id": "list",
+     "phase": "update",
+     "actualDuration": 0,
+     "startTime": 2179.0999999940395,
+     "commitTime": 2179.0999999940395
+    },
+    {
+     "id": "list",
+     "phase": "update",
+     "actualDuration": 0,
+     "startTime": 2311.8999999910593,
+     "commitTime": 2311.8999999910593
+    },
+    {
+     "id": "list",
+     "phase": "update",
+     "actualDuration": 0,
+     "startTime": 2443.199999988079,
+     "commitTime": 2443.199999988079
+    },
+    {
+     "id": "list",
+     "phase": "update",
+     "actualDuration": 55.70000000298023,
+     "startTime": 2450.3999999910593,
+     "commitTime": 2508.0999999940395
+    }
+   ],
+   "keys": [
+    {
+     "key": "r",
+     "t": 1509.5
+    },
+    {
+     "key": "e",
+     "t": 1649.699999988079
+    },
+    {
+     "key": "n",
+     "t": 1784.5999999940395
+    },
+    {
+     "key": "d",
+     "t": 1918.0999999940395
+    },
+    {
+     "key": "e",
+     "t": 2049.2999999970198
+    },
+    {
+     "key": "r",
+     "t": 2175.7999999970198
+    },
+    {
+     "key": " ",
+     "t": 2309.199999988079
+    },
+    {
+     "key": "1",
+     "t": 2439.5999999940395
+    }
+   ],
+   "t0": 1507.3999999910593,
+   "value": "render 1",
+   "rows": 139
+  },
+  {
+   "run": 1,
+   "mode": "deferred",
+   "events": [
+    {
+     "name": "keydown",
+     "interactionId": 8088,
+     "startTime": 1518.5999999940395,
+     "processingStart": 1522.7000000029802,
+     "processingEnd": 1523.2000000029802,
+     "duration": 16
+    },
+    {
+     "name": "keypress",
+     "interactionId": 8088,
+     "startTime": 1518.5999999940395,
+     "processingStart": 1523.2000000029802,
+     "processingEnd": 1526.7999999970198,
+     "duration": 16
+    },
+    {
+     "name": "beforeinput",
+     "interactionId": 0,
+     "startTime": 1523.2999999970198,
+     "processingStart": 1523.2999999970198,
+     "processingEnd": 1523.2999999970198,
+     "duration": 16
+    },
+    {
+     "name": "input",
+     "interactionId": 0,
+     "startTime": 1524.2999999970198,
+     "processingStart": 1524.5999999940395,
+     "processingEnd": 1526.7999999970198,
+     "duration": 16
+    }
+   ],
+   "loafs": [],
+   "commits": [
+    {
+     "id": "list",
+     "phase": "update",
+     "actualDuration": 0,
+     "startTime": 1525.2999999970198,
+     "commitTime": 1526.2000000029802
+    },
+    {
+     "id": "list",
+     "phase": "update",
+     "actualDuration": 0,
+     "startTime": 1662.7000000029802,
+     "commitTime": 1663.5999999940395
+    },
+    {
+     "id": "list",
+     "phase": "update",
+     "actualDuration": 0,
+     "startTime": 1795.7000000029802,
+     "commitTime": 1795.7000000029802
+    },
+    {
+     "id": "list",
+     "phase": "update",
+     "actualDuration": 0,
+     "startTime": 1928.4000000059605,
+     "commitTime": 1928.4000000059605
+    },
+    {
+     "id": "list",
+     "phase": "update",
+     "actualDuration": 0,
+     "startTime": 2059.7000000029802,
+     "commitTime": 2059.7000000029802
+    },
+    {
+     "id": "list",
+     "phase": "update",
+     "actualDuration": 0,
+     "startTime": 2192,
+     "commitTime": 2192
+    },
+    {
+     "id": "list",
+     "phase": "update",
+     "actualDuration": 0,
+     "startTime": 2324,
+     "commitTime": 2324.7999999970198
+    },
+    {
+     "id": "list",
+     "phase": "update",
+     "actualDuration": 0,
+     "startTime": 2458.9000000059605,
+     "commitTime": 2458.9000000059605
+    },
+    {
+     "id": "list",
+     "phase": "update",
+     "actualDuration": 56.60000002384186,
+     "startTime": 2465.0999999940395,
+     "commitTime": 2524.0999999940395
+    }
+   ],
+   "keys": [
+    {
+     "key": "r",
+     "t": 1518.5999999940395
+    },
+    {
+     "key": "e",
+     "t": 1658.4000000059605
+    },
+    {
+     "key": "n",
+     "t": 1791.5
+    },
+    {
+     "key": "d",
+     "t": 1924.9000000059605
+    },
+    {
+     "key": "e",
+     "t": 2056.7999999970198
+    },
+    {
+     "key": "r",
+     "t": 2189.7999999970198
+    },
+    {
+     "key": " ",
+     "t": 2320.7000000029802
+    },
+    {
+     "key": "1",
+     "t": 2453.9000000059605
+    }
+   ],
+   "t0": 1517.2000000029802,
+   "value": "render 1",
+   "rows": 139
+  },
+  {
+   "run": 2,
+   "mode": "urgent",
+   "events": [
+    {
+     "name": "keydown",
+     "interactionId": 4841,
+     "startTime": 1508.9000000059605,
+     "processingStart": 1513,
+     "processingEnd": 1513.1000000089407,
+     "duration": 792
+    },
+    {
+     "name": "keypress",
+     "interactionId": 4841,
+     "startTime": 1508.9000000059605,
+     "processingStart": 1513.1000000089407,
+     "processingEnd": 2280.2000000029802,
+     "duration": 792
+    },
+    {
+     "name": "beforeinput",
+     "interactionId": 0,
+     "startTime": 1513.2000000029802,
+     "processingStart": 1513.2000000029802,
+     "processingEnd": 1513.2000000029802,
+     "duration": 792
+    },
+    {
+     "name": "input",
+     "interactionId": 0,
+     "startTime": 1514.2999999970198,
+     "processingStart": 1514.4000000059605,
+     "processingEnd": 2262.2000000029802,
+     "duration": 792
+    },
+    {
+     "name": "keyup",
+     "interactionId": 4841,
+     "startTime": 2280.9000000059605,
+     "processingStart": 2300.7000000029802,
+     "processingEnd": 2301.2000000029802,
+     "duration": 24
+    },
+    {
+     "name": "keydown",
+     "interactionId": 4848,
+     "startTime": 2422.9000000059605,
+     "processingStart": 2423.4000000059605,
+     "processingEnd": 2423.4000000059605,
+     "duration": 168
+    },
+    {
+     "name": "keypress",
+     "interactionId": 4848,
+     "startTime": 2422.9000000059605,
+     "processingStart": 2423.4000000059605,
+     "processingEnd": 2587.1000000089407,
+     "duration": 168
+    },
+    {
+     "name": "beforeinput",
+     "interactionId": 0,
+     "startTime": 2423.4000000059605,
+     "processingStart": 2423.4000000059605,
+     "processingEnd": 2423.4000000059605,
+     "duration": 168
+    },
+    {
+     "name": "input",
+     "interactionId": 0,
+     "startTime": 2425.1000000089407,
+     "processingStart": 2425.9000000059605,
+     "processingEnd": 2581.9000000059605,
+     "duration": 168
+    },
+    {
+     "name": "keydown",
+     "interactionId": 4855,
+     "startTime": 2715.7999999970198,
+     "processingStart": 2716.2000000029802,
+     "processingEnd": 2716.6000000089407,
+     "duration": 160
+    },
+    {
+     "name": "keypress",
+     "interactionId": 4855,
+     "startTime": 2715.7999999970198,
+     "processingStart": 2716.6000000089407,
+     "processingEnd": 2868.4000000059605,
+     "duration": 160
+    },
+    {
+     "name": "beforeinput",
+     "interactionId": 0,
+     "startTime": 2716.6000000089407,
+     "processingStart": 2716.6000000089407,
+     "processingEnd": 2716.7000000029802,
+     "duration": 152
+    },
+    {
+     "name": "input",
+     "interactionId": 0,
+     "startTime": 2716.9000000059605,
+     "processingStart": 2717.7999999970198,
+     "processingEnd": 2868.2999999970198,
+     "duration": 152
+    },
+    {
+     "name": "keydown",
+     "interactionId": 4862,
+     "startTime": 2992,
+     "processingStart": 2992.2999999970198,
+     "processingEnd": 2992.4000000059605,
+     "duration": 152
+    },
+    {
+     "name": "keypress",
+     "interactionId": 4862,
+     "startTime": 2992,
+     "processingStart": 2992.4000000059605,
+     "processingEnd": 3137.2000000029802,
+     "duration": 152
+    },
+    {
+     "name": "beforeinput",
+     "interactionId": 0,
+     "startTime": 2992.4000000059605,
+     "processingStart": 2992.4000000059605,
+     "processingEnd": 2992.4000000059605,
+     "duration": 144
+    },
+    {
+     "name": "input",
+     "interactionId": 0,
+     "startTime": 2992.6000000089407,
+     "processingStart": 2993.7999999970198,
+     "processingEnd": 3137.1000000089407,
+     "duration": 144
+    },
+    {
+     "name": "keydown",
+     "interactionId": 4869,
+     "startTime": 3262.9000000059605,
+     "processingStart": 3263,
+     "processingEnd": 3264,
+     "duration": 152
+    },
+    {
+     "name": "keypress",
+     "interactionId": 4869,
+     "startTime": 3262.9000000059605,
+     "processingStart": 3264,
+     "processingEnd": 3415.6000000089407,
+     "duration": 152
+    },
+    {
+     "name": "beforeinput",
+     "interactionId": 0,
+     "startTime": 3264.1000000089407,
+     "processingStart": 3264.1000000089407,
+     "processingEnd": 3264.1000000089407,
+     "duration": 152
+    },
+    {
+     "name": "input",
+     "interactionId": 0,
+     "startTime": 3264.2999999970198,
+     "processingStart": 3265.2999999970198,
+     "processingEnd": 3414.7999999970198,
+     "duration": 152
+    },
+    {
+     "name": "keydown",
+     "interactionId": 4876,
+     "startTime": 3542.2000000029802,
+     "processingStart": 3542.5,
+     "processingEnd": 3542.6000000089407,
+     "duration": 152
+    },
+    {
+     "name": "keypress",
+     "interactionId": 4876,
+     "startTime": 3542.2000000029802,
+     "processingStart": 3542.6000000089407,
+     "processingEnd": 3690.1000000089407,
+     "duration": 152
+    },
+    {
+     "name": "beforeinput",
+     "interactionId": 0,
+     "startTime": 3542.7000000029802,
+     "processingStart": 3542.7000000029802,
+     "processingEnd": 3542.7000000029802,
+     "duration": 152
+    },
+    {
+     "name": "input",
+     "interactionId": 0,
+     "startTime": 3543.4000000059605,
+     "processingStart": 3543.6000000089407,
+     "processingEnd": 3690.1000000089407,
+     "duration": 152
+    },
+    {
+     "name": "keydown",
+     "interactionId": 4883,
+     "startTime": 3815.5,
+     "processingStart": 3816.4000000059605,
+     "processingEnd": 3817,
+     "duration": 152
+    },
+    {
+     "name": "keypress",
+     "interactionId": 4883,
+     "startTime": 3815.5,
+     "processingStart": 3817,
+     "processingEnd": 3964.2999999970198,
+     "duration": 152
+    },
+    {
+     "name": "beforeinput",
+     "interactionId": 0,
+     "startTime": 3817,
+     "processingStart": 3817,
+     "processingEnd": 3817,
+     "duration": 152
+    },
+    {
+     "name": "input",
+     "interactionId": 0,
+     "startTime": 3817.7999999970198,
+     "processingStart": 3818,
+     "processingEnd": 3963.6000000089407,
+     "duration": 152
+    },
+    {
+     "name": "keydown",
+     "interactionId": 4890,
+     "startTime": 4089.1000000089407,
+     "processingStart": 4089.2000000029802,
+     "processingEnd": 4089.2999999970198,
+     "duration": 64
+    },
+    {
+     "name": "keypress",
+     "interactionId": 4890,
+     "startTime": 4089.1000000089407,
+     "processingStart": 4089.2999999970198,
+     "processingEnd": 4150.5,
+     "duration": 64
+    },
+    {
+     "name": "beforeinput",
+     "interactionId": 0,
+     "startTime": 4089.2999999970198,
+     "processingStart": 4089.2999999970198,
+     "processingEnd": 4089.2999999970198,
+     "duration": 64
+    },
+    {
+     "name": "input",
+     "interactionId": 0,
+     "startTime": 4090.7000000029802,
+     "processingStart": 4090.7999999970198,
+     "processingEnd": 4147.9000000059605,
+     "duration": 64
+    }
+   ],
+   "loafs": [
+    {
+     "startTime": 1511.4000000059605,
+     "duration": 784.2000000029802,
+     "blockingDuration": 734,
+     "renderStart": 2280.2999999970198,
+     "styleAndLayoutStart": 2280.9000000059605,
+     "scripts": [
+      {
+       "invoker": "DIV#root.oninput",
+       "invokerType": "event-listener",
+       "duration": 746.9000000059605,
+       "forcedStyleAndLayoutDuration": 0
+      }
+     ]
+    },
+    {
+     "startTime": 2423.2999999970198,
+     "duration": 166,
+     "blockingDuration": 116,
+     "renderStart": 2587.1000000089407,
+     "styleAndLayoutStart": 2587.1000000089407,
+     "scripts": [
+      {
+       "invoker": "DIV#root.oninput",
+       "invokerType": "event-listener",
+       "duration": 155.90000000596046,
+       "forcedStyleAndLayoutDuration": 0
+      }
+     ]
+    },
+    {
+     "startTime": 2716.1000000089407,
+     "duration": 154,
+     "blockingDuration": 103.1,
+     "renderStart": 2869.2000000029802,
+     "styleAndLayoutStart": 2869.2000000029802,
+     "scripts": [
+      {
+       "invoker": "DIV#root.oninput",
+       "invokerType": "event-listener",
+       "duration": 150.5,
+       "forcedStyleAndLayoutDuration": 0
+      }
+     ]
+    },
+    {
+     "startTime": 2992.2999999970198,
+     "duration": 145.80000001192093,
+     "blockingDuration": 95.7,
+     "renderStart": 3137.2999999970198,
+     "styleAndLayoutStart": 3137.2999999970198,
+     "scripts": [
+      {
+       "invoker": "DIV#root.oninput",
+       "invokerType": "event-listener",
+       "duration": 143.30000001192093,
+       "forcedStyleAndLayoutDuration": 0
+      }
+     ]
+    },
+    {
+     "startTime": 3263,
+     "duration": 153.6000000089407,
+     "blockingDuration": 103.6,
+     "renderStart": 3415.7000000029802,
+     "styleAndLayoutStart": 3415.7000000029802,
+     "scripts": [
+      {
+       "invoker": "DIV#root.oninput",
+       "invokerType": "event-listener",
+       "duration": 149.5,
+       "forcedStyleAndLayoutDuration": 0
+      }
+     ]
+    },
+    {
+     "startTime": 3542.5,
+     "duration": 149.1000000089407,
+     "blockingDuration": 99.1,
+     "renderStart": 3690.2999999970198,
+     "styleAndLayoutStart": 3690.2999999970198,
+     "scripts": [
+      {
+       "invoker": "DIV#root.oninput",
+       "invokerType": "event-listener",
+       "duration": 146.5,
+       "forcedStyleAndLayoutDuration": 0
+      }
+     ]
+    },
+    {
+     "startTime": 3816.4000000059605,
+     "duration": 148.59999999403954,
+     "blockingDuration": 98.2,
+     "renderStart": 3964.7999999970198,
+     "styleAndLayoutStart": 3964.7999999970198,
+     "scripts": [
+      {
+       "invoker": "DIV#root.oninput",
+       "invokerType": "event-listener",
+       "duration": 145.5,
+       "forcedStyleAndLayoutDuration": 0
+      }
+     ]
+    },
+    {
+     "startTime": 4089.2000000029802,
+     "duration": 62.79999999701977,
+     "blockingDuration": 12.8,
+     "renderStart": 4150.600000008941,
+     "styleAndLayoutStart": 4150.600000008941,
+     "scripts": [
+      {
+       "invoker": "DIV#root.oninput",
+       "invokerType": "event-listener",
+       "duration": 57.1000000089407,
+       "forcedStyleAndLayoutDuration": 0
+      }
+     ]
+    }
+   ],
+   "commits": [
+    {
+     "id": "list",
+     "phase": "update",
+     "actualDuration": 730.100000038743,
+     "startTime": 1516.2999999970198,
+     "commitTime": 2247.1000000089407
+    },
+    {
+     "id": "list",
+     "phase": "update",
+     "actualDuration": 142.59999999403954,
+     "startTime": 2426.7000000029802,
+     "commitTime": 2569.7999999970198
+    },
+    {
+     "id": "list",
+     "phase": "update",
+     "actualDuration": 147.1999999731779,
+     "startTime": 2718.4000000059605,
+     "commitTime": 2866.9000000059605
+    },
+    {
+     "id": "list",
+     "phase": "update",
+     "actualDuration": 139.90000000596046,
+     "startTime": 2993.9000000059605,
+     "commitTime": 3134.9000000059605
+    },
+    {
+     "id": "list",
+     "phase": "update",
+     "actualDuration": 147,
+     "startTime": 3265.6000000089407,
+     "commitTime": 3413.9000000059605
+    },
+    {
+     "id": "list",
+     "phase": "update",
+     "actualDuration": 144,
+     "startTime": 3544.4000000059605,
+     "commitTime": 3688.9000000059605
+    },
+    {
+     "id": "list",
+     "phase": "update",
+     "actualDuration": 144.3999999910593,
+     "startTime": 3818.1000000089407,
+     "commitTime": 3962.9000000059605
+    },
+    {
+     "id": "list",
+     "phase": "update",
+     "actualDuration": 53.599999994039536,
+     "startTime": 4090.9000000059605,
+     "commitTime": 4144.600000008941
+    }
+   ],
+   "keys": [
+    {
+     "key": "r",
+     "t": 1508.9000000059605
+    },
+    {
+     "key": "e",
+     "t": 2422.9000000059605
+    },
+    {
+     "key": "n",
+     "t": 2715.7999999970198
+    },
+    {
+     "key": "d",
+     "t": 2992
+    },
+    {
+     "key": "e",
+     "t": 3262.9000000059605
+    },
+    {
+     "key": "r",
+     "t": 3542.2000000029802
+    },
+    {
+     "key": " ",
+     "t": 3815.5
+    },
+    {
+     "key": "1",
+     "t": 4089.1000000089407
+    }
+   ],
+   "t0": 1507.1000000089407,
+   "value": "render 1",
+   "rows": 139
+  },
+  {
+   "run": 2,
+   "mode": "transition",
+   "events": [
+    {
+     "name": "keydown",
+     "interactionId": 7827,
+     "startTime": 1509.4000000059605,
+     "processingStart": 1513.2000000029802,
+     "processingEnd": 1513.2999999970198,
+     "duration": 16
+    },
+    {
+     "name": "keypress",
+     "interactionId": 7827,
+     "startTime": 1509.4000000059605,
+     "processingStart": 1513.2999999970198,
+     "processingEnd": 1517.9000000059605,
+     "duration": 16
+    },
+    {
+     "name": "beforeinput",
+     "interactionId": 0,
+     "startTime": 1513.2999999970198,
+     "processingStart": 1513.2999999970198,
+     "processingEnd": 1513.2999999970198,
+     "duration": 16
+    },
+    {
+     "name": "input",
+     "interactionId": 0,
+     "startTime": 1514.2000000029802,
+     "processingStart": 1515.4000000059605,
+     "processingEnd": 1517.9000000059605,
+     "duration": 16
+    },
+    {
+     "name": "keydown",
+     "interactionId": 7834,
+     "startTime": 1650.2999999970198,
+     "processingStart": 1654.2999999970198,
+     "processingEnd": 1654.7000000029802,
+     "duration": 16
+    },
+    {
+     "name": "keypress",
+     "interactionId": 7834,
+     "startTime": 1650.2999999970198,
+     "processingStart": 1654.7000000029802,
+     "processingEnd": 1656.5999999940395,
+     "duration": 16
+    },
+    {
+     "name": "keydown",
+     "interactionId": 7855,
+     "startTime": 2050.5999999940395,
+     "processingStart": 2055.2000000029802,
+     "processingEnd": 2055.2999999970198,
+     "duration": 16
+    },
+    {
+     "name": "keypress",
+     "interactionId": 7855,
+     "startTime": 2050.5999999940395,
+     "processingStart": 2055.2999999970198,
+     "processingEnd": 2057.2999999970198,
+     "duration": 16
+    }
+   ],
+   "loafs": [],
+   "commits": [
+    {
+     "id": "list",
+     "phase": "update",
+     "actualDuration": 0,
+     "startTime": 1516.7000000029802,
+     "commitTime": 1516.7000000029802
+    },
+    {
+     "id": "list",
+     "phase": "update",
+     "actualDuration": 0,
+     "startTime": 1656.5,
+     "commitTime": 1656.5
+    },
+    {
+     "id": "list",
+     "phase": "update",
+     "actualDuration": 0,
+     "startTime": 1788.0999999940395,
+     "commitTime": 1788.0999999940395
+    },
+    {
+     "id": "list",
+     "phase": "update",
+     "actualDuration": 0,
+     "startTime": 1921.7999999970198,
+     "commitTime": 1921.7999999970198
+    },
+    {
+     "id": "list",
+     "phase": "update",
+     "actualDuration": 0,
+     "startTime": 2057.2000000029802,
+     "commitTime": 2057.2000000029802
+    },
+    {
+     "id": "list",
+     "phase": "update",
+     "actualDuration": 0,
+     "startTime": 2190.2000000029802,
+     "commitTime": 2190.2000000029802
+    },
+    {
+     "id": "list",
+     "phase": "update",
+     "actualDuration": 0,
+     "startTime": 2322.5,
+     "commitTime": 2322.5
+    },
+    {
+     "id": "list",
+     "phase": "update",
+     "actualDuration": 0,
+     "startTime": 2450.5999999940395,
+     "commitTime": 2450.5999999940395
+    },
+    {
+     "id": "list",
+     "phase": "update",
+     "actualDuration": 56.6000000089407,
+     "startTime": 2456.9000000059605,
+     "commitTime": 2515.9000000059605
+    }
+   ],
+   "keys": [
+    {
+     "key": "r",
+     "t": 1509.4000000059605
+    },
+    {
+     "key": "e",
+     "t": 1650.2999999970198
+    },
+    {
+     "key": "n",
+     "t": 1783.9000000059605
+    },
+    {
+     "key": "d",
+     "t": 1917.7999999970198
+    },
+    {
+     "key": "e",
+     "t": 2050.5999999940395
+    },
+    {
+     "key": "r",
+     "t": 2186.7000000029802
+    },
+    {
+     "key": " ",
+     "t": 2319.2000000029802
+    },
+    {
+     "key": "1",
+     "t": 2444.5
+    }
+   ],
+   "t0": 1508,
+   "value": "render 1",
+   "rows": 139
+  },
+  {
+   "run": 2,
+   "mode": "deferred",
+   "events": [
+    {
+     "name": "keydown",
+     "interactionId": 7010,
+     "startTime": 1511,
+     "processingStart": 1515.2000000029802,
+     "processingEnd": 1516.0999999940395,
+     "duration": 24
+    },
+    {
+     "name": "keypress",
+     "interactionId": 7010,
+     "startTime": 1511,
+     "processingStart": 1516.0999999940395,
+     "processingEnd": 1521,
+     "duration": 24
+    },
+    {
+     "name": "beforeinput",
+     "interactionId": 0,
+     "startTime": 1516.2000000029802,
+     "processingStart": 1516.2000000029802,
+     "processingEnd": 1516.2000000029802,
+     "duration": 16
+    },
+    {
+     "name": "input",
+     "interactionId": 0,
+     "startTime": 1517.2999999970198,
+     "processingStart": 1517.5,
+     "processingEnd": 1520.2999999970198,
+     "duration": 16
+    },
+    {
+     "name": "keydown",
+     "interactionId": 7024,
+     "startTime": 1780.0999999940395,
+     "processingStart": 1785.0999999940395,
+     "processingEnd": 1785.5999999940395,
+     "duration": 16
+    },
+    {
+     "name": "keypress",
+     "interactionId": 7024,
+     "startTime": 1780.0999999940395,
+     "processingStart": 1785.5999999940395,
+     "processingEnd": 1786.7000000029802,
+     "duration": 16
+    },
+    {
+     "name": "keydown",
+     "interactionId": 7045,
+     "startTime": 2172,
+     "processingStart": 2177.0999999940395,
+     "processingEnd": 2177.2000000029802,
+     "duration": 16
+    },
+    {
+     "name": "keypress",
+     "interactionId": 7045,
+     "startTime": 2172,
+     "processingStart": 2177.2000000029802,
+     "processingEnd": 2179.2000000029802,
+     "duration": 16
+    }
+   ],
+   "loafs": [],
+   "commits": [
+    {
+     "id": "list",
+     "phase": "update",
+     "actualDuration": 0,
+     "startTime": 1520.2000000029802,
+     "commitTime": 1520.2999999970198
+    },
+    {
+     "id": "list",
+     "phase": "update",
+     "actualDuration": 0,
+     "startTime": 1656.5,
+     "commitTime": 1656.5999999940395
+    },
+    {
+     "id": "list",
+     "phase": "update",
+     "actualDuration": 0,
+     "startTime": 1786.7000000029802,
+     "commitTime": 1786.7000000029802
+    },
+    {
+     "id": "list",
+     "phase": "update",
+     "actualDuration": 0,
+     "startTime": 1912.2000000029802,
+     "commitTime": 1912.2999999970198
+    },
+    {
+     "id": "list",
+     "phase": "update",
+     "actualDuration": 0,
+     "startTime": 2043.8999999910593,
+     "commitTime": 2044
+    },
+    {
+     "id": "list",
+     "phase": "update",
+     "actualDuration": 0,
+     "startTime": 2178.2999999970198,
+     "commitTime": 2178.2999999970198
+    },
+    {
+     "id": "list",
+     "phase": "update",
+     "actualDuration": 0,
+     "startTime": 2312.0999999940395,
+     "commitTime": 2312.0999999940395
+    },
+    {
+     "id": "list",
+     "phase": "update",
+     "actualDuration": 0,
+     "startTime": 2443.5,
+     "commitTime": 2443.5
+    },
+    {
+     "id": "list",
+     "phase": "update",
+     "actualDuration": 59.80000002682209,
+     "startTime": 2448.8999999910593,
+     "commitTime": 2510.7999999970198
+    }
+   ],
+   "keys": [
+    {
+     "key": "r",
+     "t": 1511
+    },
+    {
+     "key": "e",
+     "t": 1653.5999999940395
+    },
+    {
+     "key": "n",
+     "t": 1780.0999999940395
+    },
+    {
+     "key": "d",
+     "t": 1909.2000000029802
+    },
+    {
+     "key": "e",
+     "t": 2040.2000000029802
+    },
+    {
+     "key": "r",
+     "t": 2172
+    },
+    {
+     "key": " ",
+     "t": 2306.0999999940395
+    },
+    {
+     "key": "1",
+     "t": 2439.0999999940395
+    }
+   ],
+   "t0": 1509.3999999910593,
+   "value": "render 1",
+   "rows": 139
+  },
+  {
+   "run": 3,
+   "mode": "urgent",
+   "events": [
+    {
+     "name": "keydown",
+     "interactionId": 9345,
+     "startTime": 1510.9000000059605,
+     "processingStart": 1512.7000000029802,
+     "processingEnd": 1513.6000000089407,
+     "duration": 792
+    },
+    {
+     "name": "keypress",
+     "interactionId": 9345,
+     "startTime": 1510.9000000059605,
+     "processingStart": 1513.6000000089407,
+     "processingEnd": 2279.9000000059605,
+     "duration": 792
+    },
+    {
+     "name": "beforeinput",
+     "interactionId": 0,
+     "startTime": 1513.6000000089407,
+     "processingStart": 1513.6000000089407,
+     "processingEnd": 1513.6000000089407,
+     "duration": 792
+    },
+    {
+     "name": "input",
+     "interactionId": 0,
+     "startTime": 1514.7000000029802,
+     "processingStart": 1514.9000000059605,
+     "processingEnd": 2261.2000000029802,
+     "duration": 792
+    },
+    {
+     "name": "keyup",
+     "interactionId": 9345,
+     "startTime": 2280.6000000089407,
+     "processingStart": 2303.5,
+     "processingEnd": 2303.7000000029802,
+     "duration": 24
+    },
+    {
+     "name": "keydown",
+     "interactionId": 9352,
+     "startTime": 2426.6000000089407,
+     "processingStart": 2427.7000000029802,
+     "processingEnd": 2427.800000011921,
+     "duration": 184
+    },
+    {
+     "name": "keypress",
+     "interactionId": 9352,
+     "startTime": 2426.6000000089407,
+     "processingStart": 2427.800000011921,
+     "processingEnd": 2597.5,
+     "duration": 184
+    },
+    {
+     "name": "beforeinput",
+     "interactionId": 0,
+     "startTime": 2427.800000011921,
+     "processingStart": 2427.800000011921,
+     "processingEnd": 2427.800000011921,
+     "duration": 176
+    },
+    {
+     "name": "input",
+     "interactionId": 0,
+     "startTime": 2428.9000000059605,
+     "processingStart": 2429.1000000089407,
+     "processingEnd": 2592,
+     "duration": 176
+    },
+    {
+     "name": "keydown",
+     "interactionId": 9359,
+     "startTime": 2728,
+     "processingStart": 2728.6000000089407,
+     "processingEnd": 2728.7000000029802,
+     "duration": 152
+    },
+    {
+     "name": "keypress",
+     "interactionId": 9359,
+     "startTime": 2728,
+     "processingStart": 2728.7000000029802,
+     "processingEnd": 2876.300000011921,
+     "duration": 152
+    },
+    {
+     "name": "beforeinput",
+     "interactionId": 0,
+     "startTime": 2728.7000000029802,
+     "processingStart": 2728.7000000029802,
+     "processingEnd": 2728.7000000029802,
+     "duration": 152
+    },
+    {
+     "name": "input",
+     "interactionId": 0,
+     "startTime": 2729.7000000029802,
+     "processingStart": 2729.9000000059605,
+     "processingEnd": 2876.300000011921,
+     "duration": 152
+    },
+    {
+     "name": "keydown",
+     "interactionId": 9366,
+     "startTime": 2998.7000000029802,
+     "processingStart": 2999,
+     "processingEnd": 3000.1000000089407,
+     "duration": 152
+    },
+    {
+     "name": "keypress",
+     "interactionId": 9366,
+     "startTime": 2998.7000000029802,
+     "processingStart": 3000.1000000089407,
+     "processingEnd": 3149,
+     "duration": 152
+    },
+    {
+     "name": "beforeinput",
+     "interactionId": 0,
+     "startTime": 3000.1000000089407,
+     "processingStart": 3000.1000000089407,
+     "processingEnd": 3000.1000000089407,
+     "duration": 152
+    },
+    {
+     "name": "input",
+     "interactionId": 0,
+     "startTime": 3000.300000011921,
+     "processingStart": 3001.1000000089407,
+     "processingEnd": 3148.4000000059605,
+     "duration": 152
+    },
+    {
+     "name": "keydown",
+     "interactionId": 9373,
+     "startTime": 3275.9000000059605,
+     "processingStart": 3276.300000011921,
+     "processingEnd": 3276.4000000059605,
+     "duration": 152
+    },
+    {
+     "name": "keypress",
+     "interactionId": 9373,
+     "startTime": 3275.9000000059605,
+     "processingStart": 3276.4000000059605,
+     "processingEnd": 3423.5,
+     "duration": 152
+    },
+    {
+     "name": "beforeinput",
+     "interactionId": 0,
+     "startTime": 3276.5,
+     "processingStart": 3276.5,
+     "processingEnd": 3276.5,
+     "duration": 152
+    },
+    {
+     "name": "input",
+     "interactionId": 0,
+     "startTime": 3277.4000000059605,
+     "processingStart": 3277.5,
+     "processingEnd": 3422.5,
+     "duration": 152
+    },
+    {
+     "name": "keydown",
+     "interactionId": 9380,
+     "startTime": 3549.4000000059605,
+     "processingStart": 3549.7000000029802,
+     "processingEnd": 3549.800000011921,
+     "duration": 152
+    },
+    {
+     "name": "keypress",
+     "interactionId": 9380,
+     "startTime": 3549.4000000059605,
+     "processingStart": 3549.800000011921,
+     "processingEnd": 3695.4000000059605,
+     "duration": 152
+    },
+    {
+     "name": "beforeinput",
+     "interactionId": 0,
+     "startTime": 3549.800000011921,
+     "processingStart": 3549.800000011921,
+     "processingEnd": 3549.800000011921,
+     "duration": 152
+    },
+    {
+     "name": "input",
+     "interactionId": 0,
+     "startTime": 3550.7000000029802,
+     "processingStart": 3551.2000000029802,
+     "processingEnd": 3695.4000000059605,
+     "duration": 144
+    },
+    {
+     "name": "keydown",
+     "interactionId": 9387,
+     "startTime": 3819.4000000059605,
+     "processingStart": 3819.9000000059605,
+     "processingEnd": 3820.2000000029802,
+     "duration": 152
+    },
+    {
+     "name": "keypress",
+     "interactionId": 9387,
+     "startTime": 3819.4000000059605,
+     "processingStart": 3820.2000000029802,
+     "processingEnd": 3968.6000000089407,
+     "duration": 152
+    },
+    {
+     "name": "beforeinput",
+     "interactionId": 0,
+     "startTime": 3820.2000000029802,
+     "processingStart": 3820.2000000029802,
+     "processingEnd": 3820.2000000029802,
+     "duration": 152
+    },
+    {
+     "name": "input",
+     "interactionId": 0,
+     "startTime": 3820.9000000059605,
+     "processingStart": 3821,
+     "processingEnd": 3968.6000000089407,
+     "duration": 152
+    },
+    {
+     "name": "keydown",
+     "interactionId": 9394,
+     "startTime": 4095.2000000029802,
+     "processingStart": 4095.9000000059605,
+     "processingEnd": 4095.9000000059605,
+     "duration": 64
+    },
+    {
+     "name": "keypress",
+     "interactionId": 9394,
+     "startTime": 4095.2000000029802,
+     "processingStart": 4095.9000000059605,
+     "processingEnd": 4156.5,
+     "duration": 64
+    },
+    {
+     "name": "beforeinput",
+     "interactionId": 0,
+     "startTime": 4095.9000000059605,
+     "processingStart": 4095.9000000059605,
+     "processingEnd": 4095.9000000059605,
+     "duration": 64
+    },
+    {
+     "name": "input",
+     "interactionId": 0,
+     "startTime": 4096.800000011921,
+     "processingStart": 4096.9000000059605,
+     "processingEnd": 4153.70000000298,
+     "duration": 64
+    }
+   ],
+   "loafs": [
+    {
+     "startTime": 1511.5,
+     "duration": 783.9000000059605,
+     "blockingDuration": 733.8,
+     "renderStart": 2280,
+     "styleAndLayoutStart": 2280,
+     "scripts": [
+      {
+       "invoker": "DIV#root.oninput",
+       "invokerType": "event-listener",
+       "duration": 746.2999999970198,
+       "forcedStyleAndLayoutDuration": 0
+      }
+     ]
+    },
+    {
+     "startTime": 2427.5,
+     "duration": 172.90000000596046,
+     "blockingDuration": 122.7,
+     "renderStart": 2597.6000000089407,
+     "styleAndLayoutStart": 2597.6000000089407,
+     "scripts": [
+      {
+       "invoker": "DIV#root.oninput",
+       "invokerType": "event-listener",
+       "duration": 162.8999999910593,
+       "forcedStyleAndLayoutDuration": 0
+      }
+     ]
+    },
+    {
+     "startTime": 2728.6000000089407,
+     "duration": 149.3999999910593,
+     "blockingDuration": 98.1,
+     "renderStart": 2877.7000000029802,
+     "styleAndLayoutStart": 2877.7000000029802,
+     "scripts": [
+      {
+       "invoker": "DIV#root.oninput",
+       "invokerType": "event-listener",
+       "duration": 146.40000000596046,
+       "forcedStyleAndLayoutDuration": 0
+      }
+     ]
+    },
+    {
+     "startTime": 2999,
+     "duration": 151.1000000089407,
+     "blockingDuration": 100.9,
+     "renderStart": 3149.1000000089407,
+     "styleAndLayoutStart": 3149.1000000089407,
+     "scripts": [
+      {
+       "invoker": "DIV#root.oninput",
+       "invokerType": "event-listener",
+       "duration": 147.29999999701977,
+       "forcedStyleAndLayoutDuration": 0
+      }
+     ]
+    },
+    {
+     "startTime": 3276.2000000029802,
+     "duration": 148.70000000298023,
+     "blockingDuration": 98.5,
+     "renderStart": 3423.6000000089407,
+     "styleAndLayoutStart": 3423.7000000029802,
+     "scripts": [
+      {
+       "invoker": "DIV#root.oninput",
+       "invokerType": "event-listener",
+       "duration": 145,
+       "forcedStyleAndLayoutDuration": 0
+      }
+     ]
+    },
+    {
+     "startTime": 3549.6000000089407,
+     "duration": 146.5,
+     "blockingDuration": 96.4,
+     "renderStart": 3695.4000000059605,
+     "styleAndLayoutStart": 3695.4000000059605,
+     "scripts": [
+      {
+       "invoker": "DIV#root.oninput",
+       "invokerType": "event-listener",
+       "duration": 143.6000000089407,
+       "forcedStyleAndLayoutDuration": 0
+      }
+     ]
+    },
+    {
+     "startTime": 3819.800000011921,
+     "duration": 149.79999999701977,
+     "blockingDuration": 99.8,
+     "renderStart": 3968.7000000029802,
+     "styleAndLayoutStart": 3968.7000000029802,
+     "scripts": [
+      {
+       "invoker": "DIV#root.oninput",
+       "invokerType": "event-listener",
+       "duration": 146.80000001192093,
+       "forcedStyleAndLayoutDuration": 0
+      }
+     ]
+    },
+    {
+     "startTime": 4095.800000011921,
+     "duration": 61.29999999701977,
+     "blockingDuration": 10.9,
+     "renderStart": 4156.9000000059605,
+     "styleAndLayoutStart": 4156.9000000059605,
+     "scripts": [
+      {
+       "invoker": "DIV#root.oninput",
+       "invokerType": "event-listener",
+       "duration": 56.099999994039536,
+       "forcedStyleAndLayoutDuration": 0
+      }
+     ]
+    }
+   ],
+   "commits": [
+    {
+     "id": "list",
+     "phase": "update",
+     "actualDuration": 727.1000000089407,
+     "startTime": 1516.5,
+     "commitTime": 2245.7000000029802
+    },
+    {
+     "id": "list",
+     "phase": "update",
+     "actualDuration": 148.90000000596046,
+     "startTime": 2429.9000000059605,
+     "commitTime": 2578.9000000059605
+    },
+    {
+     "id": "list",
+     "phase": "update",
+     "actualDuration": 142.8999999910593,
+     "startTime": 2730.9000000059605,
+     "commitTime": 2875.2000000029802
+    },
+    {
+     "id": "list",
+     "phase": "update",
+     "actualDuration": 144.69999998807907,
+     "startTime": 3001.300000011921,
+     "commitTime": 3146.9000000059605
+    },
+    {
+     "id": "list",
+     "phase": "update",
+     "actualDuration": 144.1000000089407,
+     "startTime": 3277.5,
+     "commitTime": 3421.6000000089407
+    },
+    {
+     "id": "list",
+     "phase": "update",
+     "actualDuration": 142.3999999910593,
+     "startTime": 3551.300000011921,
+     "commitTime": 3693.800000011921
+    },
+    {
+     "id": "list",
+     "phase": "update",
+     "actualDuration": 146,
+     "startTime": 3821.1000000089407,
+     "commitTime": 3967.2000000029802
+    },
+    {
+     "id": "list",
+     "phase": "update",
+     "actualDuration": 53.20000000298023,
+     "startTime": 4097.70000000298,
+     "commitTime": 4151.100000008941
+    }
+   ],
+   "keys": [
+    {
+     "key": "r",
+     "t": 1510.9000000059605
+    },
+    {
+     "key": "e",
+     "t": 2426.6000000089407
+    },
+    {
+     "key": "n",
+     "t": 2728
+    },
+    {
+     "key": "d",
+     "t": 2998.7000000029802
+    },
+    {
+     "key": "e",
+     "t": 3275.9000000059605
+    },
+    {
+     "key": "r",
+     "t": 3549.4000000059605
+    },
+    {
+     "key": " ",
+     "t": 3819.4000000059605
+    },
+    {
+     "key": "1",
+     "t": 4095.2000000029802
+    }
+   ],
+   "t0": 1507.2000000029802,
+   "value": "render 1",
+   "rows": 139
+  },
+  {
+   "run": 3,
+   "mode": "transition",
+   "events": [
+    {
+     "name": "keydown",
+     "interactionId": 9120,
+     "startTime": 1510.5,
+     "processingStart": 1513.7999999970198,
+     "processingEnd": 1513.8999999910593,
+     "duration": 16
+    },
+    {
+     "name": "keypress",
+     "interactionId": 9120,
+     "startTime": 1510.5,
+     "processingStart": 1513.8999999910593,
+     "processingEnd": 1516.7999999970198,
+     "duration": 16
+    },
+    {
+     "name": "beforeinput",
+     "interactionId": 0,
+     "startTime": 1513.8999999910593,
+     "processingStart": 1513.8999999910593,
+     "processingEnd": 1513.8999999910593,
+     "duration": 16
+    },
+    {
+     "name": "keydown",
+     "interactionId": 9134,
+     "startTime": 1774.8999999910593,
+     "processingStart": 1780,
+     "processingEnd": 1780.5999999940395,
+     "duration": 16
+    },
+    {
+     "name": "keypress",
+     "interactionId": 9134,
+     "startTime": 1774.8999999910593,
+     "processingStart": 1780.5999999940395,
+     "processingEnd": 1782.2999999970198,
+     "duration": 16
+    },
+    {
+     "name": "keydown",
+     "interactionId": 9169,
+     "startTime": 2423.3999999910593,
+     "processingStart": 2428.2000000029802,
+     "processingEnd": 2428.2999999970198,
+     "duration": 16
+    },
+    {
+     "name": "keypress",
+     "interactionId": 9169,
+     "startTime": 2423.3999999910593,
+     "processingStart": 2428.2999999970198,
+     "processingEnd": 2430.7000000029802,
+     "duration": 16
+    }
+   ],
+   "loafs": [],
+   "commits": [
+    {
+     "id": "list",
+     "phase": "update",
+     "actualDuration": 0,
+     "startTime": 1516.5999999940395,
+     "commitTime": 1516.5999999940395
+    },
+    {
+     "id": "list",
+     "phase": "update",
+     "actualDuration": 0,
+     "startTime": 1644.5,
+     "commitTime": 1644.5
+    },
+    {
+     "id": "list",
+     "phase": "update",
+     "actualDuration": 0,
+     "startTime": 1781.7999999970198,
+     "commitTime": 1781.7999999970198
+    },
+    {
+     "id": "list",
+     "phase": "update",
+     "actualDuration": 0,
+     "startTime": 1913.5,
+     "commitTime": 1913.5999999940395
+    },
+    {
+     "id": "list",
+     "phase": "update",
+     "actualDuration": 0,
+     "startTime": 2043.5999999940395,
+     "commitTime": 2043.5999999940395
+    },
+    {
+     "id": "list",
+     "phase": "update",
+     "actualDuration": 0,
+     "startTime": 2169.5,
+     "commitTime": 2169.5
+    },
+    {
+     "id": "list",
+     "phase": "update",
+     "actualDuration": 0,
+     "startTime": 2301.8999999910593,
+     "commitTime": 2301.8999999910593
+    },
+    {
+     "id": "list",
+     "phase": "update",
+     "actualDuration": 0,
+     "startTime": 2430.2000000029802,
+     "commitTime": 2430.3999999910593
+    },
+    {
+     "id": "list",
+     "phase": "update",
+     "actualDuration": 53.3999999910593,
+     "startTime": 2436.0999999940395,
+     "commitTime": 2491.5999999940395
+    }
+   ],
+   "keys": [
+    {
+     "key": "r",
+     "t": 1510.5
+    },
+    {
+     "key": "e",
+     "t": 1640.8999999910593
+    },
+    {
+     "key": "n",
+     "t": 1774.8999999910593
+    },
+    {
+     "key": "d",
+     "t": 1909.5999999940395
+    },
+    {
+     "key": "e",
+     "t": 2041.5999999940395
+    },
+    {
+     "key": "r",
+     "t": 2166.3999999910593
+    },
+    {
+     "key": " ",
+     "t": 2296.7000000029802
+    },
+    {
+     "key": "1",
+     "t": 2423.3999999910593
+    }
+   ],
+   "t0": 1508.8999999910593,
+   "value": "render 1",
+   "rows": 139
+  },
+  {
+   "run": 3,
+   "mode": "deferred",
+   "events": [
+    {
+     "name": "keydown",
+     "interactionId": 6850,
+     "startTime": 1508.2000000029802,
+     "processingStart": 1511.7000000029802,
+     "processingEnd": 1512.800000011921,
+     "duration": 16
+    },
+    {
+     "name": "keypress",
+     "interactionId": 6850,
+     "startTime": 1508.2000000029802,
+     "processingStart": 1512.800000011921,
+     "processingEnd": 1516.6000000089407,
+     "duration": 16
+    },
+    {
+     "name": "beforeinput",
+     "interactionId": 0,
+     "startTime": 1512.800000011921,
+     "processingStart": 1512.800000011921,
+     "processingEnd": 1512.800000011921,
+     "duration": 16
+    },
+    {
+     "name": "keydown",
+     "interactionId": 6857,
+     "startTime": 1647.2000000029802,
+     "processingStart": 1652.7000000029802,
+     "processingEnd": 1653.2000000029802,
+     "duration": 16
+    },
+    {
+     "name": "keypress",
+     "interactionId": 6857,
+     "startTime": 1647.2000000029802,
+     "processingStart": 1653.2000000029802,
+     "processingEnd": 1655,
+     "duration": 16
+    },
+    {
+     "name": "keydown",
+     "interactionId": 6864,
+     "startTime": 1783,
+     "processingStart": 1786.6000000089407,
+     "processingEnd": 1786.7000000029802,
+     "duration": 16
+    },
+    {
+     "name": "keypress",
+     "interactionId": 6864,
+     "startTime": 1783,
+     "processingStart": 1786.7000000029802,
+     "processingEnd": 1788.7000000029802,
+     "duration": 16
+    },
+    {
+     "name": "keydown",
+     "interactionId": 6885,
+     "startTime": 2181.2000000029802,
+     "processingStart": 2185.1000000089407,
+     "processingEnd": 2185.1000000089407,
+     "duration": 16
+    },
+    {
+     "name": "keypress",
+     "interactionId": 6885,
+     "startTime": 2181.2000000029802,
+     "processingStart": 2185.1000000089407,
+     "processingEnd": 2187.7000000029802,
+     "duration": 16
+    },
+    {
+     "name": "keydown",
+     "interactionId": 6899,
+     "startTime": 2445.5,
+     "processingStart": 2449.5,
+     "processingEnd": 2449.6000000089407,
+     "duration": 16
+    },
+    {
+     "name": "keypress",
+     "interactionId": 6899,
+     "startTime": 2445.5,
+     "processingStart": 2449.6000000089407,
+     "processingEnd": 2451.5,
+     "duration": 16
+    }
+   ],
+   "loafs": [],
+   "commits": [
+    {
+     "id": "list",
+     "phase": "update",
+     "actualDuration": 0,
+     "startTime": 1515.7000000029802,
+     "commitTime": 1516.1000000089407
+    },
+    {
+     "id": "list",
+     "phase": "update",
+     "actualDuration": 0,
+     "startTime": 1654.9000000059605,
+     "commitTime": 1654.9000000059605
+    },
+    {
+     "id": "list",
+     "phase": "update",
+     "actualDuration": 0,
+     "startTime": 1788.6000000089407,
+     "commitTime": 1788.6000000089407
+    },
+    {
+     "id": "list",
+     "phase": "update",
+     "actualDuration": 0,
+     "startTime": 1921.9000000059605,
+     "commitTime": 1922
+    },
+    {
+     "id": "list",
+     "phase": "update",
+     "actualDuration": 0,
+     "startTime": 2051.2000000029802,
+     "commitTime": 2051.2000000029802
+    },
+    {
+     "id": "list",
+     "phase": "update",
+     "actualDuration": 0,
+     "startTime": 2186.7000000029802,
+     "commitTime": 2186.7000000029802
+    },
+    {
+     "id": "list",
+     "phase": "update",
+     "actualDuration": 0,
+     "startTime": 2318.7000000029802,
+     "commitTime": 2318.7000000029802
+    },
+    {
+     "id": "list",
+     "phase": "update",
+     "actualDuration": 0,
+     "startTime": 2451.5,
+     "commitTime": 2451.5
+    },
+    {
+     "id": "list",
+     "phase": "update",
+     "actualDuration": 56.19999998807907,
+     "startTime": 2458.6000000089407,
+     "commitTime": 2517.5
+    }
+   ],
+   "keys": [
+    {
+     "key": "r",
+     "t": 1508.2000000029802
+    },
+    {
+     "key": "e",
+     "t": 1647.2000000029802
+    },
+    {
+     "key": "n",
+     "t": 1783
+    },
+    {
+     "key": "d",
+     "t": 1916.5
+    },
+    {
+     "key": "e",
+     "t": 2048.9000000059605
+    },
+    {
+     "key": "r",
+     "t": 2181.2000000029802
+    },
+    {
+     "key": " ",
+     "t": 2315.6000000089407
+    },
+    {
+     "key": "1",
+     "t": 2445.5
+    }
+   ],
+   "t0": 1507.4000000059605,
+   "value": "render 1",
+   "rows": 139
+  },
+  {
+   "run": 4,
+   "mode": "urgent",
+   "events": [
+    {
+     "name": "keydown",
+     "interactionId": 1617,
+     "startTime": 1507.6000000089407,
+     "processingStart": 1511,
+     "processingEnd": 1512.300000011921,
+     "duration": 792
+    },
+    {
+     "name": "keypress",
+     "interactionId": 1617,
+     "startTime": 1507.6000000089407,
+     "processingStart": 1512.300000011921,
+     "processingEnd": 2275.1000000089407,
+     "duration": 792
+    },
+    {
+     "name": "beforeinput",
+     "interactionId": 0,
+     "startTime": 1512.4000000059605,
+     "processingStart": 1512.4000000059605,
+     "processingEnd": 1512.4000000059605,
+     "duration": 792
+    },
+    {
+     "name": "input",
+     "interactionId": 0,
+     "startTime": 1513.5,
+     "processingStart": 1513.800000011921,
+     "processingEnd": 2256,
+     "duration": 784
+    },
+    {
+     "name": "keyup",
+     "interactionId": 1617,
+     "startTime": 2275.7000000029802,
+     "processingStart": 2276.1000000089407,
+     "processingEnd": 2276.1000000089407,
+     "duration": 24
+    },
+    {
+     "name": "keydown",
+     "interactionId": 1624,
+     "startTime": 2396.800000011921,
+     "processingStart": 2397.4000000059605,
+     "processingEnd": 2397.4000000059605,
+     "duration": 176
+    },
+    {
+     "name": "keypress",
+     "interactionId": 1624,
+     "startTime": 2396.800000011921,
+     "processingStart": 2397.4000000059605,
+     "processingEnd": 2562.1000000089407,
+     "duration": 176
+    },
+    {
+     "name": "beforeinput",
+     "interactionId": 0,
+     "startTime": 2397.5,
+     "processingStart": 2397.5,
+     "processingEnd": 2397.5,
+     "duration": 176
+    },
+    {
+     "name": "input",
+     "interactionId": 0,
+     "startTime": 2398.4000000059605,
+     "processingStart": 2398.5,
+     "processingEnd": 2556.300000011921,
+     "duration": 176
+    },
+    {
+     "name": "keydown",
+     "interactionId": 1631,
+     "startTime": 2692.9000000059605,
+     "processingStart": 2693.300000011921,
+     "processingEnd": 2693.300000011921,
+     "duration": 152
+    },
+    {
+     "name": "keypress",
+     "interactionId": 1631,
+     "startTime": 2692.9000000059605,
+     "processingStart": 2693.300000011921,
+     "processingEnd": 2840.6000000089407,
+     "duration": 152
+    },
+    {
+     "name": "beforeinput",
+     "interactionId": 0,
+     "startTime": 2693.300000011921,
+     "processingStart": 2693.300000011921,
+     "processingEnd": 2693.300000011921,
+     "duration": 152
+    },
+    {
+     "name": "input",
+     "interactionId": 0,
+     "startTime": 2694.2000000029802,
+     "processingStart": 2694.300000011921,
+     "processingEnd": 2840.6000000089407,
+     "duration": 152
+    },
+    {
+     "name": "keydown",
+     "interactionId": 1638,
+     "startTime": 2962.300000011921,
+     "processingStart": 2962.4000000059605,
+     "processingEnd": 2963.4000000059605,
+     "duration": 152
+    },
+    {
+     "name": "keypress",
+     "interactionId": 1638,
+     "startTime": 2962.300000011921,
+     "processingStart": 2963.4000000059605,
+     "processingEnd": 3110.1000000089407,
+     "duration": 152
+    },
+    {
+     "name": "beforeinput",
+     "interactionId": 0,
+     "startTime": 2963.4000000059605,
+     "processingStart": 2963.4000000059605,
+     "processingEnd": 2963.4000000059605,
+     "duration": 152
+    },
+    {
+     "name": "input",
+     "interactionId": 0,
+     "startTime": 2963.9000000059605,
+     "processingStart": 2964,
+     "processingEnd": 3110.1000000089407,
+     "duration": 152
+    },
+    {
+     "name": "keydown",
+     "interactionId": 1645,
+     "startTime": 3236.2000000029802,
+     "processingStart": 3236.300000011921,
+     "processingEnd": 3236.7000000029802,
+     "duration": 160
+    },
+    {
+     "name": "keypress",
+     "interactionId": 1645,
+     "startTime": 3236.2000000029802,
+     "processingStart": 3236.7000000029802,
+     "processingEnd": 3391,
+     "duration": 160
+    },
+    {
+     "name": "beforeinput",
+     "interactionId": 0,
+     "startTime": 3236.7000000029802,
+     "processingStart": 3236.7000000029802,
+     "processingEnd": 3236.7000000029802,
+     "duration": 160
+    },
+    {
+     "name": "input",
+     "interactionId": 0,
+     "startTime": 3236.9000000059605,
+     "processingStart": 3237.800000011921,
+     "processingEnd": 3390.800000011921,
+     "duration": 160
+    },
+    {
+     "name": "keydown",
+     "interactionId": 1652,
+     "startTime": 3517,
+     "processingStart": 3517.2000000029802,
+     "processingEnd": 3517.2000000029802,
+     "duration": 160
+    },
+    {
+     "name": "keypress",
+     "interactionId": 1652,
+     "startTime": 3517,
+     "processingStart": 3517.2000000029802,
+     "processingEnd": 3670.2000000029802,
+     "duration": 160
+    },
+    {
+     "name": "beforeinput",
+     "interactionId": 0,
+     "startTime": 3517.300000011921,
+     "processingStart": 3517.300000011921,
+     "processingEnd": 3517.300000011921,
+     "duration": 160
+    },
+    {
+     "name": "input",
+     "interactionId": 0,
+     "startTime": 3518.1000000089407,
+     "processingStart": 3519.1000000089407,
+     "processingEnd": 3670.2000000029802,
+     "duration": 152
+    },
+    {
+     "name": "keydown",
+     "interactionId": 1659,
+     "startTime": 3797.2000000029802,
+     "processingStart": 3797.4000000059605,
+     "processingEnd": 3798.300000011921,
+     "duration": 152
+    },
+    {
+     "name": "keypress",
+     "interactionId": 1659,
+     "startTime": 3797.2000000029802,
+     "processingStart": 3798.300000011921,
+     "processingEnd": 3944,
+     "duration": 152
+    },
+    {
+     "name": "beforeinput",
+     "interactionId": 0,
+     "startTime": 3798.300000011921,
+     "processingStart": 3798.300000011921,
+     "processingEnd": 3798.300000011921,
+     "duration": 152
+    },
+    {
+     "name": "input",
+     "interactionId": 0,
+     "startTime": 3798.800000011921,
+     "processingStart": 3798.9000000059605,
+     "processingEnd": 3944,
+     "duration": 152
+    },
+    {
+     "name": "keydown",
+     "interactionId": 1666,
+     "startTime": 4067.4000000059605,
+     "processingStart": 4067.7000000029802,
+     "processingEnd": 4067.800000011921,
+     "duration": 64
+    },
+    {
+     "name": "keypress",
+     "interactionId": 1666,
+     "startTime": 4067.4000000059605,
+     "processingStart": 4067.800000011921,
+     "processingEnd": 4130.100000008941,
+     "duration": 64
+    },
+    {
+     "name": "beforeinput",
+     "interactionId": 0,
+     "startTime": 4067.800000011921,
+     "processingStart": 4067.800000011921,
+     "processingEnd": 4067.800000011921,
+     "duration": 64
+    },
+    {
+     "name": "input",
+     "interactionId": 0,
+     "startTime": 4068.7000000029802,
+     "processingStart": 4068.7000000029802,
+     "processingEnd": 4127.70000000298,
+     "duration": 64
+    }
+   ],
+   "loafs": [
+    {
+     "startTime": 1510.300000011921,
+     "duration": 780.8999999910593,
+     "blockingDuration": 730.1,
+     "renderStart": 2276.9000000059605,
+     "styleAndLayoutStart": 2276.9000000059605,
+     "scripts": [
+      {
+       "invoker": "DIV#root.oninput",
+       "invokerType": "event-listener",
+       "duration": 742.1999999880791,
+       "forcedStyleAndLayoutDuration": 0
+      }
+     ]
+    },
+    {
+     "startTime": 2397,
+     "duration": 167.5,
+     "blockingDuration": 117.4,
+     "renderStart": 2562.300000011921,
+     "styleAndLayoutStart": 2562.300000011921,
+     "scripts": [
+      {
+       "invoker": "DIV#root.oninput",
+       "invokerType": "event-listener",
+       "duration": 157.80000001192093,
+       "forcedStyleAndLayoutDuration": 0
+      }
+     ]
+    },
+    {
+     "startTime": 2693.2000000029802,
+     "duration": 149.40000000596046,
+     "blockingDuration": 98.5,
+     "renderStart": 2841.5,
+     "styleAndLayoutStart": 2841.5,
+     "scripts": [
+      {
+       "invoker": "DIV#root.oninput",
+       "invokerType": "event-listener",
+       "duration": 146.19999998807907,
+       "forcedStyleAndLayoutDuration": 0
+      }
+     ]
+    },
+    {
+     "startTime": 2962.4000000059605,
+     "duration": 149.20000000298023,
+     "blockingDuration": 98.7,
+     "renderStart": 3110.6000000089407,
+     "styleAndLayoutStart": 3110.7000000029802,
+     "scripts": [
+      {
+       "invoker": "DIV#root.oninput",
+       "invokerType": "event-listener",
+       "duration": 145.90000000596046,
+       "forcedStyleAndLayoutDuration": 0
+      }
+     ]
+    },
+    {
+     "startTime": 3236.300000011921,
+     "duration": 155.59999999403954,
+     "blockingDuration": 105.6,
+     "renderStart": 3391.1000000089407,
+     "styleAndLayoutStart": 3391.1000000089407,
+     "scripts": [
+      {
+       "invoker": "DIV#root.oninput",
+       "invokerType": "event-listener",
+       "duration": 153,
+       "forcedStyleAndLayoutDuration": 0
+      }
+     ]
+    },
+    {
+     "startTime": 3517.1000000089407,
+     "duration": 154.70000000298023,
+     "blockingDuration": 104.1,
+     "renderStart": 3670.9000000059605,
+     "styleAndLayoutStart": 3670.9000000059605,
+     "scripts": [
+      {
+       "invoker": "DIV#root.oninput",
+       "invokerType": "event-listener",
+       "duration": 151.09999999403954,
+       "forcedStyleAndLayoutDuration": 0
+      }
+     ]
+    },
+    {
+     "startTime": 3797.4000000059605,
+     "duration": 148.40000000596046,
+     "blockingDuration": 97.2,
+     "renderStart": 3945.2000000029802,
+     "styleAndLayoutStart": 3945.2000000029802,
+     "scripts": [
+      {
+       "invoker": "DIV#root.oninput",
+       "invokerType": "event-listener",
+       "duration": 145.09999999403954,
+       "forcedStyleAndLayoutDuration": 0
+      }
+     ]
+    },
+    {
+     "startTime": 4067.6000000089407,
+     "duration": 63.20000000298023,
+     "blockingDuration": 13.1,
+     "renderStart": 4130.20000000298,
+     "styleAndLayoutStart": 4130.20000000298,
+     "scripts": [
+      {
+       "invoker": "DIV#root.oninput",
+       "invokerType": "event-listener",
+       "duration": 59,
+       "forcedStyleAndLayoutDuration": 0
+      }
+     ]
+    }
+   ],
+   "commits": [
+    {
+     "id": "list",
+     "phase": "update",
+     "actualDuration": 723.8000000417233,
+     "startTime": 1515,
+     "commitTime": 2240.5
+    },
+    {
+     "id": "list",
+     "phase": "update",
+     "actualDuration": 141.90000000596046,
+     "startTime": 2399.1000000089407,
+     "commitTime": 2541.6000000089407
+    },
+    {
+     "id": "list",
+     "phase": "update",
+     "actualDuration": 143.59999999403954,
+     "startTime": 2695.1000000089407,
+     "commitTime": 2838.7000000029802
+    },
+    {
+     "id": "list",
+     "phase": "update",
+     "actualDuration": 142.69999998807907,
+     "startTime": 2965,
+     "commitTime": 3108
+    },
+    {
+     "id": "list",
+     "phase": "update",
+     "actualDuration": 150.69999998807907,
+     "startTime": 3238.300000011921,
+     "commitTime": 3389.1000000089407
+    },
+    {
+     "id": "list",
+     "phase": "update",
+     "actualDuration": 148.59999999403954,
+     "startTime": 3519.300000011921,
+     "commitTime": 3669.1000000089407
+    },
+    {
+     "id": "list",
+     "phase": "update",
+     "actualDuration": 142.79999999701977,
+     "startTime": 3799.800000011921,
+     "commitTime": 3942.6000000089407
+    },
+    {
+     "id": "list",
+     "phase": "update",
+     "actualDuration": 54.900000005960464,
+     "startTime": 4069.5,
+     "commitTime": 4124.600000008941
+    }
+   ],
+   "keys": [
+    {
+     "key": "r",
+     "t": 1507.6000000089407
+    },
+    {
+     "key": "e",
+     "t": 2396.800000011921
+    },
+    {
+     "key": "n",
+     "t": 2692.9000000059605
+    },
+    {
+     "key": "d",
+     "t": 2962.300000011921
+    },
+    {
+     "key": "e",
+     "t": 3236.2000000029802
+    },
+    {
+     "key": "r",
+     "t": 3517
+    },
+    {
+     "key": " ",
+     "t": 3797.2000000029802
+    },
+    {
+     "key": "1",
+     "t": 4067.4000000059605
+    }
+   ],
+   "t0": 1506.7000000029802,
+   "value": "render 1",
+   "rows": 139
+  },
+  {
+   "run": 4,
+   "mode": "transition",
+   "events": [
+    {
+     "name": "keydown",
+     "interactionId": 5763,
+     "startTime": 1520.3999999910593,
+     "processingStart": 1526.2999999970198,
+     "processingEnd": 1527.2000000029802,
+     "duration": 24
+    },
+    {
+     "name": "keypress",
+     "interactionId": 5763,
+     "startTime": 1520.3999999910593,
+     "processingStart": 1527.2000000029802,
+     "processingEnd": 1532.2000000029802,
+     "duration": 24
+    },
+    {
+     "name": "beforeinput",
+     "interactionId": 0,
+     "startTime": 1527.2000000029802,
+     "processingStart": 1527.2000000029802,
+     "processingEnd": 1527.2000000029802,
+     "duration": 16
+    },
+    {
+     "name": "input",
+     "interactionId": 0,
+     "startTime": 1528.3999999910593,
+     "processingStart": 1529.3999999910593,
+     "processingEnd": 1532.2000000029802,
+     "duration": 16
+    },
+    {
+     "name": "keydown",
+     "interactionId": 5770,
+     "startTime": 1663.3999999910593,
+     "processingStart": 1668.2999999970198,
+     "processingEnd": 1668.2999999970198,
+     "duration": 16
+    },
+    {
+     "name": "keypress",
+     "interactionId": 5770,
+     "startTime": 1663.3999999910593,
+     "processingStart": 1668.2999999970198,
+     "processingEnd": 1670.5999999940395,
+     "duration": 16
+    },
+    {
+     "name": "keydown",
+     "interactionId": 5798,
+     "startTime": 2198.2000000029802,
+     "processingStart": 2204.0999999940395,
+     "processingEnd": 2204.2999999970198,
+     "duration": 16
+    },
+    {
+     "name": "keypress",
+     "interactionId": 5798,
+     "startTime": 2198.2000000029802,
+     "processingStart": 2204.2999999970198,
+     "processingEnd": 2206,
+     "duration": 16
+    },
+    {
+     "name": "keydown",
+     "interactionId": 5805,
+     "startTime": 2334.7000000029802,
+     "processingStart": 2340.2000000029802,
+     "processingEnd": 2340.2000000029802,
+     "duration": 16
+    },
+    {
+     "name": "keypress",
+     "interactionId": 5805,
+     "startTime": 2334.7000000029802,
+     "processingStart": 2340.2000000029802,
+     "processingEnd": 2342.2999999970198,
+     "duration": 16
+    }
+   ],
+   "loafs": [],
+   "commits": [
+    {
+     "id": "list",
+     "phase": "update",
+     "actualDuration": 0,
+     "startTime": 1530.3999999910593,
+     "commitTime": 1531.5999999940395
+    },
+    {
+     "id": "list",
+     "phase": "update",
+     "actualDuration": 0,
+     "startTime": 1670,
+     "commitTime": 1670
+    },
+    {
+     "id": "list",
+     "phase": "update",
+     "actualDuration": 0,
+     "startTime": 1803.5,
+     "commitTime": 1803.5
+    },
+    {
+     "id": "list",
+     "phase": "update",
+     "actualDuration": 0,
+     "startTime": 1935.2000000029802,
+     "commitTime": 1935.2000000029802
+    },
+    {
+     "id": "list",
+     "phase": "update",
+     "actualDuration": 0,
+     "startTime": 2068.5,
+     "commitTime": 2068.5
+    },
+    {
+     "id": "list",
+     "phase": "update",
+     "actualDuration": 0,
+     "startTime": 2205.8999999910593,
+     "commitTime": 2205.8999999910593
+    },
+    {
+     "id": "list",
+     "phase": "update",
+     "actualDuration": 0,
+     "startTime": 2341.3999999910593,
+     "commitTime": 2341.3999999910593
+    },
+    {
+     "id": "list",
+     "phase": "update",
+     "actualDuration": 0,
+     "startTime": 2475.7000000029802,
+     "commitTime": 2475.7000000029802
+    },
+    {
+     "id": "list",
+     "phase": "update",
+     "actualDuration": 49.1000000089407,
+     "startTime": 2483.7999999970198,
+     "commitTime": 2533.8999999910593
+    }
+   ],
+   "keys": [
+    {
+     "key": "r",
+     "t": 1520.3999999910593
+    },
+    {
+     "key": "e",
+     "t": 1663.3999999910593
+    },
+    {
+     "key": "n",
+     "t": 1801.2999999970198
+    },
+    {
+     "key": "d",
+     "t": 1932.5999999940395
+    },
+    {
+     "key": "e",
+     "t": 2064.5
+    },
+    {
+     "key": "r",
+     "t": 2198.2000000029802
+    },
+    {
+     "key": " ",
+     "t": 2334.7000000029802
+    },
+    {
+     "key": "1",
+     "t": 2473.2999999970198
+    }
+   ],
+   "t0": 1519,
+   "value": "render 1",
+   "rows": 139
+  },
+  {
+   "run": 4,
+   "mode": "deferred",
+   "events": [
+    {
+     "name": "keydown",
+     "interactionId": 6281,
+     "startTime": 1505.5,
+     "processingStart": 1510.0999999940395,
+     "processingEnd": 1510.2999999970198,
+     "duration": 16
+    },
+    {
+     "name": "keypress",
+     "interactionId": 6281,
+     "startTime": 1505.5,
+     "processingStart": 1510.2999999970198,
+     "processingEnd": 1514.0999999940395,
+     "duration": 16
+    },
+    {
+     "name": "beforeinput",
+     "interactionId": 0,
+     "startTime": 1510.4000000059605,
+     "processingStart": 1510.4000000059605,
+     "processingEnd": 1510.4000000059605,
+     "duration": 16
+    },
+    {
+     "name": "input",
+     "interactionId": 0,
+     "startTime": 1511.7999999970198,
+     "processingStart": 1512.5,
+     "processingEnd": 1514.0999999940395,
+     "duration": 16
+    },
+    {
+     "name": "keydown",
+     "interactionId": 6295,
+     "startTime": 1772.7000000029802,
+     "processingStart": 1777.0999999940395,
+     "processingEnd": 1777.2000000029802,
+     "duration": 16
+    },
+    {
+     "name": "keypress",
+     "interactionId": 6295,
+     "startTime": 1772.7000000029802,
+     "processingStart": 1777.2000000029802,
+     "processingEnd": 1778.5999999940395,
+     "duration": 16
+    },
+    {
+     "name": "keydown",
+     "interactionId": 6309,
+     "startTime": 2036.5,
+     "processingStart": 2040.7000000029802,
+     "processingEnd": 2040.7000000029802,
+     "duration": 16
+    },
+    {
+     "name": "keypress",
+     "interactionId": 6309,
+     "startTime": 2036.5,
+     "processingStart": 2040.7000000029802,
+     "processingEnd": 2041.9000000059605,
+     "duration": 16
+    }
+   ],
+   "loafs": [],
+   "commits": [
+    {
+     "id": "list",
+     "phase": "update",
+     "actualDuration": 0,
+     "startTime": 1513.9000000059605,
+     "commitTime": 1514
+    },
+    {
+     "id": "list",
+     "phase": "update",
+     "actualDuration": 0,
+     "startTime": 1650,
+     "commitTime": 1650
+    },
+    {
+     "id": "list",
+     "phase": "update",
+     "actualDuration": 0,
+     "startTime": 1778.5,
+     "commitTime": 1778.5999999940395
+    },
+    {
+     "id": "list",
+     "phase": "update",
+     "actualDuration": 0,
+     "startTime": 1906.5,
+     "commitTime": 1906.5
+    },
+    {
+     "id": "list",
+     "phase": "update",
+     "actualDuration": 0,
+     "startTime": 2041.9000000059605,
+     "commitTime": 2041.9000000059605
+    },
+    {
+     "id": "list",
+     "phase": "update",
+     "actualDuration": 0,
+     "startTime": 2167.2999999970198,
+     "commitTime": 2167.2999999970198
+    },
+    {
+     "id": "list",
+     "phase": "update",
+     "actualDuration": 0,
+     "startTime": 2300,
+     "commitTime": 2300
+    },
+    {
+     "id": "list",
+     "phase": "update",
+     "actualDuration": 0,
+     "startTime": 2434,
+     "commitTime": 2434
+    },
+    {
+     "id": "list",
+     "phase": "update",
+     "actualDuration": 58.900000005960464,
+     "startTime": 2439.9000000059605,
+     "commitTime": 2500.9000000059605
+    }
+   ],
+   "keys": [
+    {
+     "key": "r",
+     "t": 1505.5
+    },
+    {
+     "key": "e",
+     "t": 1646
+    },
+    {
+     "key": "n",
+     "t": 1772.7000000029802
+    },
+    {
+     "key": "d",
+     "t": 1902.4000000059605
+    },
+    {
+     "key": "e",
+     "t": 2036.5
+    },
+    {
+     "key": "r",
+     "t": 2163.7000000029802
+    },
+    {
+     "key": " ",
+     "t": 2295.2999999970198
+    },
+    {
+     "key": "1",
+     "t": 2429.7999999970198
+    }
+   ],
+   "t0": 1504.5999999940395,
+   "value": "render 1",
+   "rows": 139
+  }
+ ]
+}
